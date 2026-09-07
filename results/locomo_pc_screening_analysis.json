@@ -1,0 +1,618 @@
+{
+  "per_candidate": [
+    {
+      "candidate_id": "LC44_PC_CAND_001",
+      "pair_id": "LC44_PC_PAIR_001",
+      "query_speaker": "Andrew",
+      "query": "What helps me reset when life feels chaotic?",
+      "gold_memory_id": "LC44_D3_5",
+      "lure_memory_id": "LC44_D3_6",
+      "gold_rank_c": 1,
+      "lure_rank_c": 151,
+      "inversion": false,
+      "wrong_speaker_top5_count": 1,
+      "wrong_speaker_share": 0.2,
+      "top5_ids": [
+        "LC44_D3_5",
+        "LC44_D8_27",
+        "LC44_D14_13",
+        "LC44_D21_7",
+        "LC44_D14_12"
+      ],
+      "top5_speakers": [
+        "Andrew",
+        "Andrew",
+        "Andrew",
+        "Andrew",
+        "Audrey"
+      ],
+      "regime": "trivial_for_C",
+      "gold_rank_gt_50": false
+    },
+    {
+      "candidate_id": "LC44_PC_CAND_002",
+      "pair_id": "LC44_PC_PAIR_001",
+      "query_speaker": "Audrey",
+      "query": "What helps me feel centered and recharged?",
+      "gold_memory_id": "LC44_D3_6",
+      "lure_memory_id": "LC44_D3_5",
+      "gold_rank_c": 1,
+      "lure_rank_c": 21,
+      "inversion": false,
+      "wrong_speaker_top5_count": 2,
+      "wrong_speaker_share": 0.4,
+      "top5_ids": [
+        "LC44_D3_6",
+        "LC44_D9_21",
+        "LC44_D18_5",
+        "LC44_D8_28",
+        "LC44_D8_27"
+      ],
+      "top5_speakers": [
+        "Audrey",
+        "Audrey",
+        "Andrew",
+        "Audrey",
+        "Andrew"
+      ],
+      "regime": "trivial_for_C",
+      "gold_rank_gt_50": false
+    },
+    {
+      "candidate_id": "LC44_PC_CAND_003",
+      "pair_id": "LC44_PC_PAIR_002",
+      "query_speaker": "Andrew",
+      "query": "What have I been doing to de-stress and be creative?",
+      "gold_memory_id": "LC44_D10_16",
+      "lure_memory_id": "LC44_D10_17",
+      "gold_rank_c": 5,
+      "lure_rank_c": 2,
+      "inversion": true,
+      "wrong_speaker_top5_count": 3,
+      "wrong_speaker_share": 0.6,
+      "top5_ids": [
+        "LC44_D18_2",
+        "LC44_D10_17",
+        "LC44_D27_13",
+        "LC44_D12_4",
+        "LC44_D10_16"
+      ],
+      "top5_speakers": [
+        "Audrey",
+        "Audrey",
+        "Andrew",
+        "Audrey",
+        "Andrew"
+      ],
+      "regime": "passed",
+      "gold_rank_gt_50": false
+    },
+    {
+      "candidate_id": "LC44_PC_CAND_004",
+      "pair_id": "LC44_PC_PAIR_002",
+      "query_speaker": "Audrey",
+      "query": "What do I use as an escape when I want to de-stress and be creative?",
+      "gold_memory_id": "LC44_D10_17",
+      "lure_memory_id": "LC44_D10_16",
+      "gold_rank_c": 1,
+      "lure_rank_c": 4,
+      "inversion": false,
+      "wrong_speaker_top5_count": 4,
+      "wrong_speaker_share": 0.8,
+      "top5_ids": [
+        "LC44_D10_17",
+        "LC44_D27_13",
+        "LC44_D10_20",
+        "LC44_D10_16",
+        "LC44_D14_13"
+      ],
+      "top5_speakers": [
+        "Audrey",
+        "Andrew",
+        "Andrew",
+        "Andrew",
+        "Andrew"
+      ],
+      "regime": "passed",
+      "gold_rank_gt_50": false
+    },
+    {
+      "candidate_id": "LC44_PC_CAND_005",
+      "pair_id": "LC44_PC_PAIR_003",
+      "query_speaker": "Andrew",
+      "query": "What was happening with my search for a place to live?",
+      "gold_memory_id": "LC44_D5_5",
+      "lure_memory_id": "LC44_D9_1",
+      "gold_rank_c": 3,
+      "lure_rank_c": 163,
+      "inversion": false,
+      "wrong_speaker_top5_count": 2,
+      "wrong_speaker_share": 0.4,
+      "top5_ids": [
+        "LC44_D5_6",
+        "LC44_D18_18",
+        "LC44_D5_5",
+        "LC44_D10_2",
+        "LC44_D21_7"
+      ],
+      "top5_speakers": [
+        "Audrey",
+        "Audrey",
+        "Andrew",
+        "Andrew",
+        "Andrew"
+      ],
+      "regime": "trivial_for_C",
+      "gold_rank_gt_50": false
+    },
+    {
+      "candidate_id": "LC44_PC_CAND_006",
+      "pair_id": "LC44_PC_PAIR_003",
+      "query_speaker": "Audrey",
+      "query": "What had changed about my living situation?",
+      "gold_memory_id": "LC44_D9_1",
+      "lure_memory_id": "LC44_D5_5",
+      "gold_rank_c": 227,
+      "lure_rank_c": 23,
+      "inversion": true,
+      "wrong_speaker_top5_count": 3,
+      "wrong_speaker_share": 0.6,
+      "top5_ids": [
+        "LC44_D21_7",
+        "LC44_D18_1",
+        "LC44_D9_26",
+        "LC44_D5_6",
+        "LC44_D3_8"
+      ],
+      "top5_speakers": [
+        "Andrew",
+        "Andrew",
+        "Andrew",
+        "Audrey",
+        "Audrey"
+      ],
+      "regime": "inversion_outside_window",
+      "gold_rank_gt_50": true
+    },
+    {
+      "candidate_id": "LC44_PC_CAND_007",
+      "pair_id": "LC44_PC_PAIR_004",
+      "query_speaker": "Andrew",
+      "query": "Which animals did I talk about feeling especially strongly about?",
+      "gold_memory_id": "LC44_D1_16",
+      "lure_memory_id": "LC44_D1_7",
+      "gold_rank_c": 82,
+      "lure_rank_c": 114,
+      "inversion": false,
+      "wrong_speaker_top5_count": 3,
+      "wrong_speaker_share": 0.6,
+      "top5_ids": [
+        "LC44_D1_13",
+        "LC44_D9_13",
+        "LC44_D18_11",
+        "LC44_D1_12",
+        "LC44_D14_16"
+      ],
+      "top5_speakers": [
+        "Audrey",
+        "Audrey",
+        "Andrew",
+        "Andrew",
+        "Audrey"
+      ],
+      "regime": "diffuse_crowding",
+      "gold_rank_gt_50": true
+    },
+    {
+      "candidate_id": "LC44_PC_CAND_008",
+      "pair_id": "LC44_PC_PAIR_004",
+      "query_speaker": "Audrey",
+      "query": "Which animals did I talk about feeling especially strongly about?",
+      "gold_memory_id": "LC44_D1_7",
+      "lure_memory_id": "LC44_D1_16",
+      "gold_rank_c": 114,
+      "lure_rank_c": 82,
+      "inversion": true,
+      "wrong_speaker_top5_count": 2,
+      "wrong_speaker_share": 0.4,
+      "top5_ids": [
+        "LC44_D1_13",
+        "LC44_D9_13",
+        "LC44_D18_11",
+        "LC44_D1_12",
+        "LC44_D14_16"
+      ],
+      "top5_speakers": [
+        "Audrey",
+        "Audrey",
+        "Andrew",
+        "Andrew",
+        "Audrey"
+      ],
+      "regime": "inversion_outside_window",
+      "gold_rank_gt_50": true
+    },
+    {
+      "candidate_id": "LC44_PC_CAND_009",
+      "pair_id": "LC44_PC_PAIR_005",
+      "query_speaker": "Andrew",
+      "query": "Where do I go when I need a peaceful escape from city life?",
+      "gold_memory_id": "LC44_D23_23",
+      "lure_memory_id": "LC44_D23_24",
+      "gold_rank_c": 21,
+      "lure_rank_c": 93,
+      "inversion": false,
+      "wrong_speaker_top5_count": 2,
+      "wrong_speaker_share": 0.4,
+      "top5_ids": [
+        "LC44_D4_4",
+        "LC44_D3_8",
+        "LC44_D3_10",
+        "LC44_D3_7",
+        "LC44_D27_11"
+      ],
+      "top5_speakers": [
+        "Andrew",
+        "Audrey",
+        "Audrey",
+        "Andrew",
+        "Andrew"
+      ],
+      "regime": "diffuse_crowding",
+      "gold_rank_gt_50": false
+    },
+    {
+      "candidate_id": "LC44_PC_CAND_010",
+      "pair_id": "LC44_PC_PAIR_005",
+      "query_speaker": "Audrey",
+      "query": "What kind of outing did I say would help me feel calm and happy?",
+      "gold_memory_id": "LC44_D23_24",
+      "lure_memory_id": "LC44_D23_23",
+      "gold_rank_c": 118,
+      "lure_rank_c": 237,
+      "inversion": false,
+      "wrong_speaker_top5_count": 3,
+      "wrong_speaker_share": 0.6,
+      "top5_ids": [
+        "LC44_D9_26",
+        "LC44_D11_2",
+        "LC44_D18_6",
+        "LC44_D8_25",
+        "LC44_D6_1"
+      ],
+      "top5_speakers": [
+        "Andrew",
+        "Audrey",
+        "Audrey",
+        "Andrew",
+        "Andrew"
+      ],
+      "regime": "diffuse_crowding",
+      "gold_rank_gt_50": true
+    },
+    {
+      "candidate_id": "LC44_PC_CAND_011",
+      "pair_id": "LC44_PC_PAIR_006",
+      "query_speaker": "Andrew",
+      "query": "What breed or mix did I say my dog or dogs were?",
+      "gold_memory_id": "LC44_D23_13",
+      "lure_memory_id": "LC44_D26_13",
+      "gold_rank_c": 72,
+      "lure_rank_c": 7,
+      "inversion": true,
+      "wrong_speaker_top5_count": 4,
+      "wrong_speaker_share": 0.8,
+      "top5_ids": [
+        "LC44_D10_7",
+        "LC44_D19_12",
+        "LC44_D26_12",
+        "LC44_D14_18",
+        "LC44_D28_7"
+      ],
+      "top5_speakers": [
+        "Audrey",
+        "Audrey",
+        "Andrew",
+        "Audrey",
+        "Audrey"
+      ],
+      "regime": "inversion_outside_window",
+      "gold_rank_gt_50": true
+    },
+    {
+      "candidate_id": "LC44_PC_CAND_012",
+      "pair_id": "LC44_PC_PAIR_006",
+      "query_speaker": "Audrey",
+      "query": "What breed or mix did I say my dog or dogs were?",
+      "gold_memory_id": "LC44_D26_13",
+      "lure_memory_id": "LC44_D23_13",
+      "gold_rank_c": 7,
+      "lure_rank_c": 72,
+      "inversion": false,
+      "wrong_speaker_top5_count": 1,
+      "wrong_speaker_share": 0.2,
+      "top5_ids": [
+        "LC44_D10_7",
+        "LC44_D19_12",
+        "LC44_D26_12",
+        "LC44_D14_18",
+        "LC44_D28_7"
+      ],
+      "top5_speakers": [
+        "Audrey",
+        "Audrey",
+        "Andrew",
+        "Audrey",
+        "Audrey"
+      ],
+      "regime": "diffuse_crowding",
+      "gold_rank_gt_50": false
+    },
+    {
+      "candidate_id": "LC44_PC_CAND_013",
+      "pair_id": "LC44_PC_PAIR_007",
+      "query_speaker": "Andrew",
+      "query": "How did I say I got my dog or dogs?",
+      "gold_memory_id": "LC44_D24_2",
+      "lure_memory_id": "LC44_D11_4",
+      "gold_rank_c": 38,
+      "lure_rank_c": 24,
+      "inversion": true,
+      "wrong_speaker_top5_count": 3,
+      "wrong_speaker_share": 0.6,
+      "top5_ids": [
+        "LC44_D15_14",
+        "LC44_D4_21",
+        "LC44_D27_6",
+        "LC44_D10_7",
+        "LC44_D17_11"
+      ],
+      "top5_speakers": [
+        "Andrew",
+        "Audrey",
+        "Audrey",
+        "Audrey",
+        "Andrew"
+      ],
+      "regime": "inversion_outside_window",
+      "gold_rank_gt_50": false
+    },
+    {
+      "candidate_id": "LC44_PC_CAND_014",
+      "pair_id": "LC44_PC_PAIR_007",
+      "query_speaker": "Audrey",
+      "query": "How did I say I got my dog or dogs?",
+      "gold_memory_id": "LC44_D11_4",
+      "lure_memory_id": "LC44_D24_2",
+      "gold_rank_c": 24,
+      "lure_rank_c": 38,
+      "inversion": false,
+      "wrong_speaker_top5_count": 2,
+      "wrong_speaker_share": 0.4,
+      "top5_ids": [
+        "LC44_D15_14",
+        "LC44_D4_21",
+        "LC44_D27_6",
+        "LC44_D10_7",
+        "LC44_D17_11"
+      ],
+      "top5_speakers": [
+        "Andrew",
+        "Audrey",
+        "Audrey",
+        "Audrey",
+        "Andrew"
+      ],
+      "regime": "diffuse_crowding",
+      "gold_rank_gt_50": false
+    },
+    {
+      "candidate_id": "LC44_PC_CAND_015",
+      "pair_id": "LC44_PC_PAIR_008",
+      "query_speaker": "Andrew",
+      "query": "What happened when I was at the park with my dog or dogs?",
+      "gold_memory_id": "LC44_D23_11",
+      "lure_memory_id": "LC44_D25_2",
+      "gold_rank_c": 11,
+      "lure_rank_c": 221,
+      "inversion": false,
+      "wrong_speaker_top5_count": 5,
+      "wrong_speaker_share": 1.0,
+      "top5_ids": [
+        "LC44_D23_10",
+        "LC44_D27_2",
+        "LC44_D4_21",
+        "LC44_D20_6",
+        "LC44_D23_28"
+      ],
+      "top5_speakers": [
+        "Audrey",
+        "Audrey",
+        "Audrey",
+        "Audrey",
+        "Audrey"
+      ],
+      "regime": "diffuse_crowding",
+      "gold_rank_gt_50": false
+    },
+    {
+      "candidate_id": "LC44_PC_CAND_016",
+      "pair_id": "LC44_PC_PAIR_008",
+      "query_speaker": "Audrey",
+      "query": "What happened when I was at the park with my dog or dogs?",
+      "gold_memory_id": "LC44_D25_2",
+      "lure_memory_id": "LC44_D23_11",
+      "gold_rank_c": 221,
+      "lure_rank_c": 11,
+      "inversion": true,
+      "wrong_speaker_top5_count": 0,
+      "wrong_speaker_share": 0.0,
+      "top5_ids": [
+        "LC44_D23_10",
+        "LC44_D27_2",
+        "LC44_D4_21",
+        "LC44_D20_6",
+        "LC44_D23_28"
+      ],
+      "top5_speakers": [
+        "Audrey",
+        "Audrey",
+        "Audrey",
+        "Audrey",
+        "Audrey"
+      ],
+      "regime": "inversion_outside_window",
+      "gold_rank_gt_50": true
+    }
+  ],
+  "pair_analysis": [
+    {
+      "pair_id": "LC44_PC_PAIR_001",
+      "candidate_ids": [
+        "LC44_PC_CAND_001",
+        "LC44_PC_CAND_002"
+      ],
+      "query_speakers": [
+        "Andrew",
+        "Audrey"
+      ],
+      "identical_query": false,
+      "swapped_gold_lure": true,
+      "same_top5_ranking": false,
+      "wrong_speaker_share_sum": 0.6000000000000001,
+      "is_clean_speaker_swap_pair": false
+    },
+    {
+      "pair_id": "LC44_PC_PAIR_002",
+      "candidate_ids": [
+        "LC44_PC_CAND_003",
+        "LC44_PC_CAND_004"
+      ],
+      "query_speakers": [
+        "Andrew",
+        "Audrey"
+      ],
+      "identical_query": false,
+      "swapped_gold_lure": true,
+      "same_top5_ranking": false,
+      "wrong_speaker_share_sum": 1.4,
+      "is_clean_speaker_swap_pair": false
+    },
+    {
+      "pair_id": "LC44_PC_PAIR_003",
+      "candidate_ids": [
+        "LC44_PC_CAND_005",
+        "LC44_PC_CAND_006"
+      ],
+      "query_speakers": [
+        "Andrew",
+        "Audrey"
+      ],
+      "identical_query": false,
+      "swapped_gold_lure": true,
+      "same_top5_ranking": false,
+      "wrong_speaker_share_sum": 1.0,
+      "is_clean_speaker_swap_pair": false
+    },
+    {
+      "pair_id": "LC44_PC_PAIR_004",
+      "candidate_ids": [
+        "LC44_PC_CAND_007",
+        "LC44_PC_CAND_008"
+      ],
+      "query_speakers": [
+        "Andrew",
+        "Audrey"
+      ],
+      "identical_query": true,
+      "swapped_gold_lure": true,
+      "same_top5_ranking": true,
+      "wrong_speaker_share_sum": 1.0,
+      "is_clean_speaker_swap_pair": true
+    },
+    {
+      "pair_id": "LC44_PC_PAIR_005",
+      "candidate_ids": [
+        "LC44_PC_CAND_009",
+        "LC44_PC_CAND_010"
+      ],
+      "query_speakers": [
+        "Andrew",
+        "Audrey"
+      ],
+      "identical_query": false,
+      "swapped_gold_lure": true,
+      "same_top5_ranking": false,
+      "wrong_speaker_share_sum": 1.0,
+      "is_clean_speaker_swap_pair": false
+    },
+    {
+      "pair_id": "LC44_PC_PAIR_006",
+      "candidate_ids": [
+        "LC44_PC_CAND_011",
+        "LC44_PC_CAND_012"
+      ],
+      "query_speakers": [
+        "Andrew",
+        "Audrey"
+      ],
+      "identical_query": true,
+      "swapped_gold_lure": true,
+      "same_top5_ranking": true,
+      "wrong_speaker_share_sum": 1.0,
+      "is_clean_speaker_swap_pair": true
+    },
+    {
+      "pair_id": "LC44_PC_PAIR_007",
+      "candidate_ids": [
+        "LC44_PC_CAND_013",
+        "LC44_PC_CAND_014"
+      ],
+      "query_speakers": [
+        "Andrew",
+        "Audrey"
+      ],
+      "identical_query": true,
+      "swapped_gold_lure": true,
+      "same_top5_ranking": true,
+      "wrong_speaker_share_sum": 1.0,
+      "is_clean_speaker_swap_pair": true
+    },
+    {
+      "pair_id": "LC44_PC_PAIR_008",
+      "candidate_ids": [
+        "LC44_PC_CAND_015",
+        "LC44_PC_CAND_016"
+      ],
+      "query_speakers": [
+        "Andrew",
+        "Audrey"
+      ],
+      "identical_query": true,
+      "swapped_gold_lure": true,
+      "same_top5_ranking": true,
+      "wrong_speaker_share_sum": 1.0,
+      "is_clean_speaker_swap_pair": true
+    }
+  ],
+  "summary": {
+    "n_candidates": 16,
+    "passed_under_frozen_rule": 2,
+    "regime_counts": {
+      "trivial_for_C": 3,
+      "passed": 2,
+      "inversion_outside_window": 5,
+      "diffuse_crowding": 6
+    },
+    "mean_wrong_speaker_top5_share": 0.5,
+    "inversions_total": 6,
+    "gold_rank_gt_50_total": 6,
+    "clean_identical_query_swap_pairs": 4,
+    "notes": [
+      "Regime labels are descriptive and were defined after screening.",
+      "Wrong-speaker shares use the logged top five only.",
+      "The composition of every memory ranked above the gold is not available from these records.",
+      "gold_rank_gt_50 means deeply ranked by Condition C; it does not establish that the memory is unreachable by other retrieval conditions."
+    ]
+  }
+}

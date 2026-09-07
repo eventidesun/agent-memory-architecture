@@ -1,0 +1,83 @@
+{
+  "corpus": "primary",
+  "n_runs": 3,
+  "n_memories": 49,
+  "model": "openai/gpt-4o",
+  "temperature": 0.0,
+  "type": {
+    "alpha": 0.8423704414587332,
+    "unanimous": 0.8163265306122449,
+    "n_unanimous": 40,
+    "n_total": 49,
+    "disagreement_pairs": [
+      {
+        "types": [
+          "emotional_state",
+          "preference"
+        ],
+        "count": 2
+      },
+      {
+        "types": [
+          "conflict",
+          "promise"
+        ],
+        "count": 1
+      },
+      {
+        "types": [
+          "preference",
+          "promise"
+        ],
+        "count": 1
+      },
+      {
+        "types": [
+          "emotional_state",
+          "narrative_event"
+        ],
+        "count": 1
+      },
+      {
+        "types": [
+          "emotional_state",
+          "fact"
+        ],
+        "count": 1
+      },
+      {
+        "types": [
+          "fact",
+          "narrative_event"
+        ],
+        "count": 1
+      },
+      {
+        "types": [
+          "fact",
+          "preference"
+        ],
+        "count": 1
+      },
+      {
+        "types": [
+          "fact",
+          "promise"
+        ],
+        "count": 1
+      }
+    ]
+  },
+  "salience": {
+    "alpha": 0.9632386749282946,
+    "mean_abs_deviation": 0.011791383219954646,
+    "max_abs_deviation": 0.13333333333333333,
+    "exact_agreement": 0.8163265306122449
+  },
+  "importance": {
+    "alpha": 0.8562956318058359,
+    "mean_abs_deviation": 0.02766439909297052,
+    "max_abs_deviation": 0.26666666666666666,
+    "exact_agreement": 0.6530612244897959
+  }
+}

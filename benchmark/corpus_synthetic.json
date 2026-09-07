@@ -1,0 +1,2798 @@
+[
+  {
+    "speaker": "S01",
+    "session_id": 1,
+    "user_message": "I was late for my shift this morning because my car wouldn't start. It's been acting up since last Tuesday.",
+    "agent_response": "Did you manage to get it fixed?"
+  },
+  {
+    "speaker": "S01",
+    "session_id": 1,
+    "user_message": "My roommate has been buying new plants for the apartment every week. We're running out of window space!",
+    "agent_response": "Are you planning to add more shelves?"
+  },
+  {
+    "speaker": "S01",
+    "session_id": 1,
+    "user_message": "Overnight shifts are exhausting, but coffee helps me stay on my feet. I prefer an Americano over anything else.",
+    "agent_response": "Do you have a favorite place to get coffee?"
+  },
+  {
+    "speaker": "S01",
+    "session_id": 1,
+    "user_message": "I keep hearing the neighbors' dog barking late at night when I get home. It's been going on for a month now.",
+    "agent_response": "Have you talked to them about it?"
+  },
+  {
+    "speaker": "S01",
+    "session_id": 1,
+    "user_message": "My manager asked me to cover an extra shift on Saturday. I guess there goes my weekend plans.",
+    "agent_response": "Will you still find time to relax?"
+  },
+  {
+    "speaker": "S01",
+    "session_id": 2,
+    "user_message": "Yesterday, I tried a new recipe for vegetable stir-fry, but I think I added too much ginger.",
+    "agent_response": "Will you adjust the recipe next time?"
+  },
+  {
+    "speaker": "S01",
+    "session_id": 2,
+    "user_message": "My sister is visiting next week, and we plan to go see a local theater performance. It's been ages since I've been to one.",
+    "agent_response": "What play are you going to see?"
+  },
+  {
+    "speaker": "S01",
+    "session_id": 2,
+    "user_message": "I need to get my flu shot before the end of the month. It's easy to forget with my schedule.",
+    "agent_response": "Have you booked an appointment yet?"
+  },
+  {
+    "speaker": "S01",
+    "session_id": 2,
+    "user_message": "I spent my day off cleaning out my closet. It's amazing how many things I've accumulated over the years.",
+    "agent_response": "Did you donate any of the items?"
+  },
+  {
+    "speaker": "S01",
+    "session_id": 2,
+    "user_message": "I've been thinking about starting a small herb garden on the balcony. It would be nice to have fresh basil.",
+    "agent_response": "Have you decided on which herbs to plant?"
+  },
+  {
+    "speaker": "S01",
+    "session_id": 3,
+    "user_message": "My roommate and I started a movie marathon of old sci-fi classics last night. We watched 'Blade Runner' first.",
+    "agent_response": "What's next on your list?"
+  },
+  {
+    "speaker": "S01",
+    "session_id": 3,
+    "user_message": "I finally found the perfect pair of sneakers last weekend. They're comfortable enough for those long hospital shifts.",
+    "agent_response": "Where did you buy them?"
+  },
+  {
+    "speaker": "S01",
+    "session_id": 3,
+    "user_message": "I realized I haven't taken a vacation in over a year. I need to plan a getaway soon.",
+    "agent_response": "Do you have a destination in mind?"
+  },
+  {
+    "speaker": "S01",
+    "session_id": 3,
+    "user_message": "Our break room coffee machine broke down again. It's the third time this year.",
+    "agent_response": "Is there a plan to replace it soon?"
+  },
+  {
+    "speaker": "S01",
+    "session_id": 3,
+    "user_message": "I started reading a new mystery novel on my commute. It keeps me intrigued during those long bus rides.",
+    "agent_response": "Who is the author?"
+  },
+  {
+    "speaker": "S01",
+    "session_id": 4,
+    "user_message": "My roommate managed to lock herself out again yesterday. I had to leave work early to let her in.",
+    "agent_response": "Have you considered a spare key solution?"
+  },
+  {
+    "speaker": "S01",
+    "session_id": 4,
+    "user_message": "I volunteered for the hospital's blood drive next month. It's something I've always wanted to do.",
+    "agent_response": "How long have you been volunteering?"
+  },
+  {
+    "speaker": "S01",
+    "session_id": 4,
+    "user_message": "I love biking around the city on my days off. It clears my mind and gives me a chance to explore new places.",
+    "agent_response": "Do you have a favorite path or trail?"
+  },
+  {
+    "speaker": "S01",
+    "session_id": 4,
+    "user_message": "This morning, I attended my first yoga class. It was challenging but surprisingly relaxing.",
+    "agent_response": "Will you attend regularly?"
+  },
+  {
+    "speaker": "S01",
+    "session_id": 4,
+    "user_message": "I spilled coffee on my scrubs before my shift today. Had to borrow a spare from the hospital locker.",
+    "agent_response": "Did it clean off easily?"
+  },
+  {
+    "speaker": "S01",
+    "session_id": 5,
+    "user_message": "My roommate started a new job last week. She's now working at a tech company downtown.",
+    "agent_response": "Is she enjoying it so far?"
+  },
+  {
+    "speaker": "S01",
+    "session_id": 5,
+    "user_message": "I misplaced my favorite stethoscope today. It's bright purple, so hopefully I'll find it soon.",
+    "agent_response": "Have you checked the usual places?"
+  },
+  {
+    "speaker": "S01",
+    "session_id": 5,
+    "user_message": "It's getting a bit cold at night. I think it's time to bring out the heavier blankets.",
+    "agent_response": "Have you put away your summer clothes yet?"
+  },
+  {
+    "speaker": "S01",
+    "session_id": 5,
+    "user_message": "I promised my friend I'd go to her art exhibit next Friday. She's been working on it for months.",
+    "agent_response": "What kind of art does she create?"
+  },
+  {
+    "speaker": "S01",
+    "session_id": 5,
+    "user_message": "I spent an hour trying to fix the bathroom faucet today. It still drips, but at least it's not constant.",
+    "agent_response": "Will you call a plumber?"
+  },
+  {
+    "speaker": "S01",
+    "session_id": 5,
+    "user_message": "My new phone arrived yesterday, but I accidentally ordered the wrong color case. It's lime green!",
+    "agent_response": "Will you return it or keep it?"
+  },
+  {
+    "speaker": "S01",
+    "session_id": 5,
+    "user_message": "I went to a farmers' market over the weekend and bought some fresh apples. They make for great snacks during my shifts.",
+    "agent_response": "Did you pick up anything else interesting?"
+  },
+  {
+    "speaker": "S01",
+    "session_id": 5,
+    "user_message": "I lost track of time watching cooking videos last night. Now I have a few new recipes to try.",
+    "agent_response": "Which one looks the most interesting to you?"
+  },
+  {
+    "speaker": "S01",
+    "session_id": 5,
+    "user_message": "We finally got a new dishwasher installed yesterday. The old one leaked for months before the landlord got around to it.",
+    "agent_response": "Is the new one working well?"
+  },
+  {
+    "speaker": "S01",
+    "session_id": 5,
+    "user_message": "I accidentally left my phone charger at home, so my phone died halfway through my shift. I need to buy a spare one.",
+    "agent_response": "Do you have a charging station at work?"
+  },
+  {
+    "speaker": "S02",
+    "session_id": 1,
+    "user_message": "I finally finished reading 'To Kill a Mockingbird' to my granddaughter yesterday.",
+    "agent_response": "What did she think of it?"
+  },
+  {
+    "speaker": "S02",
+    "session_id": 1,
+    "user_message": "My tomatoes just started turning red, which is a bit later than last year.",
+    "agent_response": "Were you expecting them earlier?"
+  },
+  {
+    "speaker": "S02",
+    "session_id": 1,
+    "user_message": "I tried a new recipe for zucchini muffins and they turned out surprisingly good.",
+    "agent_response": "Will you make them again?"
+  },
+  {
+    "speaker": "S02",
+    "session_id": 1,
+    "user_message": "My eldest called from Oregon and said they're coming for Thanksgiving this year.",
+    "agent_response": "That must be exciting news."
+  },
+  {
+    "speaker": "S02",
+    "session_id": 1,
+    "user_message": "I can't believe it's been 15 years since I last set foot in a classroom.",
+    "agent_response": "Do you miss teaching?"
+  },
+  {
+    "speaker": "S02",
+    "session_id": 2,
+    "user_message": "The dishwasher started leaking Tuesday and the landlord says Friday is the earliest they can come by.",
+    "agent_response": "Did you manage without it?"
+  },
+  {
+    "speaker": "S02",
+    "session_id": 2,
+    "user_message": "I planted some lavender in the front yard, and the bees seem especially happy about it.",
+    "agent_response": "Is the lavender thriving?"
+  },
+  {
+    "speaker": "S02",
+    "session_id": 2,
+    "user_message": "I found some old photo albums when I was cleaning out the attic yesterday.",
+    "agent_response": "Did they bring back memories?"
+  },
+  {
+    "speaker": "S02",
+    "session_id": 2,
+    "user_message": "I'm planning to make some jam with the blueberries I harvested this morning.",
+    "agent_response": "What kind of jam will you make?"
+  },
+  {
+    "speaker": "S02",
+    "session_id": 2,
+    "user_message": "My grandson showed me how to use video chat on my phone last weekend.",
+    "agent_response": "Did you find it helpful?"
+  },
+  {
+    "speaker": "S02",
+    "session_id": 3,
+    "user_message": "The roses I planted last year finally bloomed, and they're a beautiful shade of pink.",
+    "agent_response": "Are they as you expected?"
+  },
+  {
+    "speaker": "S02",
+    "session_id": 3,
+    "user_message": "I signed up for a pottery class that starts next week.",
+    "agent_response": "Have you tried pottery before?"
+  },
+  {
+    "speaker": "S02",
+    "session_id": 3,
+    "user_message": "The piano has been out of tune since winter, and I'm thinking of getting it fixed soon.",
+    "agent_response": "Do you play often?"
+  },
+  {
+    "speaker": "S02",
+    "session_id": 3,
+    "user_message": "I made a quilt for my youngest daughter's birthday, and she loved it.",
+    "agent_response": "Was it a surprise gift?"
+  },
+  {
+    "speaker": "S02",
+    "session_id": 3,
+    "user_message": "I spilled coffee on my favorite gardening book yesterday, and I'm hoping it dries without too much damage.",
+    "agent_response": "Was it a special book?"
+  },
+  {
+    "speaker": "S02",
+    "session_id": 4,
+    "user_message": "I saw a hummingbird in the garden this morning, which made my day.",
+    "agent_response": "Do hummingbirds visit often?"
+  },
+  {
+    "speaker": "S02",
+    "session_id": 4,
+    "user_message": "I attended a community choir concert in the park on Sunday.",
+    "agent_response": "How was the performance?"
+  },
+  {
+    "speaker": "S02",
+    "session_id": 4,
+    "user_message": "I tried knitting a scarf for the first time, but I keep dropping stitches.",
+    "agent_response": "Will you try again?"
+  },
+  {
+    "speaker": "S02",
+    "session_id": 4,
+    "user_message": "I've been invited to a book club by one of my neighbors.",
+    "agent_response": "Are you considering joining?"
+  },
+  {
+    "speaker": "S02",
+    "session_id": 4,
+    "user_message": "My daughter brought over a new board game called Catan, and we had a family game night.",
+    "agent_response": "Did everyone enjoy it?"
+  },
+  {
+    "speaker": "S02",
+    "session_id": 5,
+    "user_message": "The gardenias are unusually fragrant this year, and the scent fills the whole backyard.",
+    "agent_response": "Have you been spending more time outside?"
+  },
+  {
+    "speaker": "S02",
+    "session_id": 5,
+    "user_message": "I found a stray dog outside my house, but its owner was nearby and came to get it soon after.",
+    "agent_response": "Was it a friendly encounter?"
+  },
+  {
+    "speaker": "S02",
+    "session_id": 5,
+    "user_message": "I miss the hustle and bustle of the school halls, but I enjoy the quiet of mornings now.",
+    "agent_response": "What do you do with your quiet mornings?"
+  },
+  {
+    "speaker": "S02",
+    "session_id": 5,
+    "user_message": "I saw a beautiful full moon last night and thought about how we used to study it in class.",
+    "agent_response": "Did you share your sight with anyone?"
+  },
+  {
+    "speaker": "S02",
+    "session_id": 5,
+    "user_message": "The strawberries I planted last spring are producing more fruit than I can keep up with.",
+    "agent_response": "Are you considering sharing or preserving them?"
+  },
+  {
+    "speaker": "S02",
+    "session_id": 5,
+    "user_message": "I tried baking bread from scratch, and though it didn't rise much, it tasted good.",
+    "agent_response": "Will you tweak the recipe next time?"
+  },
+  {
+    "speaker": "S02",
+    "session_id": 5,
+    "user_message": "My son recommended a new podcast about gardening, and I started listening to it yesterday.",
+    "agent_response": "Is it informative for you?"
+  },
+  {
+    "speaker": "S02",
+    "session_id": 5,
+    "user_message": "I unearthed an old recipe for apple pie from my mother's recipe box and tried it out again.",
+    "agent_response": "Did it bring back any childhood memories?"
+  },
+  {
+    "speaker": "S02",
+    "session_id": 5,
+    "user_message": "The lawn mower ran out of gas halfway through, so I have to finish the job tomorrow.",
+    "agent_response": "Was this the first time this season?"
+  },
+  {
+    "speaker": "S03",
+    "session_id": 1,
+    "user_message": "I had to coordinate a big restock at the warehouse this morning before my run.",
+    "agent_response": "Was it more challenging than usual?"
+  },
+  {
+    "speaker": "S03",
+    "session_id": 1,
+    "user_message": "I'm planning to do my long run in the park this weekend to switch up the scenery.",
+    "agent_response": "Have you mapped out your route?"
+  },
+  {
+    "speaker": "S03",
+    "session_id": 1,
+    "user_message": "I managed to shave two minutes off my 10k time yesterday!",
+    "agent_response": "What do you attribute the improvement to?"
+  },
+  {
+    "speaker": "S03",
+    "session_id": 1,
+    "user_message": "My sister sent me a new pair of running shoes as an early birthday gift.",
+    "agent_response": "Have you tried them on yet?"
+  },
+  {
+    "speaker": "S03",
+    "session_id": 1,
+    "user_message": "The warehouse's HVAC system broke down again, so it was stifling in there today.",
+    "agent_response": "Is someone coming to fix it soon?"
+  },
+  {
+    "speaker": "S03",
+    "session_id": 2,
+    "user_message": "I spent the afternoon setting up new shelving units at work.",
+    "agent_response": "Did it take longer than you expected?"
+  },
+  {
+    "speaker": "S03",
+    "session_id": 2,
+    "user_message": "I've been experimenting with different pre-run snacks to see what fuels me best.",
+    "agent_response": "Have you found a favorite?"
+  },
+  {
+    "speaker": "S03",
+    "session_id": 2,
+    "user_message": "I signed up for a pacing workshop to improve my race strategy.",
+    "agent_response": "When is it scheduled for?"
+  },
+  {
+    "speaker": "S03",
+    "session_id": 2,
+    "user_message": "My daughter made a banner for me to cheer me on during the half marathon.",
+    "agent_response": "Did she use your favorite colors?"
+  },
+  {
+    "speaker": "S03",
+    "session_id": 2,
+    "user_message": "I had to reschedule my run because I stayed late inventorying new arrivals.",
+    "agent_response": "Were there any surprises in the shipment?"
+  },
+  {
+    "speaker": "S03",
+    "session_id": 3,
+    "user_message": "I'm considering joining a local running club to find training partners.",
+    "agent_response": "Have you looked into any groups yet?"
+  },
+  {
+    "speaker": "S03",
+    "session_id": 3,
+    "user_message": "I tried a new app to track my runs, but it drained my phone battery too fast.",
+    "agent_response": "Are you switching back to your old method?"
+  },
+  {
+    "speaker": "S03",
+    "session_id": 3,
+    "user_message": "We got a shipment of seasonal items today, which needed immediate sorting.",
+    "agent_response": "Did you have enough staff to handle it?"
+  },
+  {
+    "speaker": "S03",
+    "session_id": 3,
+    "user_message": "My neighbor invited me to join a yoga class to help with my running form.",
+    "agent_response": "Are you planning to accept the invitation?"
+  },
+  {
+    "speaker": "S03",
+    "session_id": 3,
+    "user_message": "I realized my smartwatch isn't syncing my runs correctly lately.",
+    "agent_response": "Have you tried troubleshooting it?"
+  },
+  {
+    "speaker": "S03",
+    "session_id": 4,
+    "user_message": "I really enjoy running in the early mornings when the streets are quiet.",
+    "agent_response": "Does that help you focus?"
+  },
+  {
+    "speaker": "S03",
+    "session_id": 4,
+    "user_message": "I had to deal with a delivery delay that messed up our schedule this week.",
+    "agent_response": "Were you able to sort it out?"
+  },
+  {
+    "speaker": "S03",
+    "session_id": 4,
+    "user_message": "I discovered a new podcast that's perfect for listening during long runs.",
+    "agent_response": "What's the format of the podcast?"
+  },
+  {
+    "speaker": "S03",
+    "session_id": 4,
+    "user_message": "I've been using a foam roller to help with muscle soreness after workouts.",
+    "agent_response": "Is it relieving the soreness?"
+  },
+  {
+    "speaker": "S03",
+    "session_id": 4,
+    "user_message": "I scheduled a gait analysis to make sure my running form is on track.",
+    "agent_response": "When do you have the appointment?"
+  },
+  {
+    "speaker": "S03",
+    "session_id": 5,
+    "user_message": "The new hire at the warehouse is catching on quickly, which has been a relief.",
+    "agent_response": "Does that make your job easier?"
+  },
+  {
+    "speaker": "S03",
+    "session_id": 5,
+    "user_message": "I'm planning a recovery week in my training plan to prevent burnout.",
+    "agent_response": "Do you have activities planned for it?"
+  },
+  {
+    "speaker": "S03",
+    "session_id": 5,
+    "user_message": "I finally nailed down my half marathon playlist after tweaking it for weeks.",
+    "agent_response": "Is it all high-energy tracks?"
+  },
+  {
+    "speaker": "S03",
+    "session_id": 5,
+    "user_message": "I had a mishap with my water bottle during today's run and got soaked.",
+    "agent_response": "Did it affect your run much?"
+  },
+  {
+    "speaker": "S03",
+    "session_id": 5,
+    "user_message": "My spouse signed us up for a cooking class, which should be a nice change of pace.",
+    "agent_response": "Are you looking forward to it?"
+  },
+  {
+    "speaker": "S03",
+    "session_id": 1,
+    "user_message": "I've been trying to balance my workload with my training schedule more effectively.",
+    "agent_response": "Is it working out so far?"
+  },
+  {
+    "speaker": "S03",
+    "session_id": 2,
+    "user_message": "I finally learned how to lace my running shoes to prevent blisters.",
+    "agent_response": "Has it made a difference already?"
+  },
+  {
+    "speaker": "S03",
+    "session_id": 3,
+    "user_message": "I had to train in the rain today, which was both refreshing and challenging.",
+    "agent_response": "Did you enjoy the change in weather?"
+  },
+  {
+    "speaker": "S03",
+    "session_id": 4,
+    "user_message": "My lunch breaks have turned into short reading sessions to relax during the workday.",
+    "agent_response": "What book are you reading currently?"
+  },
+  {
+    "speaker": "S03",
+    "session_id": 5,
+    "user_message": "The kids have been interested in joining me for short runs around the block.",
+    "agent_response": "Are you encouraging them to keep it up?"
+  },
+  {
+    "speaker": "S04",
+    "session_id": 1,
+    "user_message": "I finally submitted my paper on the mineral compositions found in the Kalahari Desert yesterday.",
+    "agent_response": "How did it feel to submit?"
+  },
+  {
+    "speaker": "S04",
+    "session_id": 1,
+    "user_message": "The new geological hammer I ordered arrived today, just in time for my field trip next week.",
+    "agent_response": "Are you excited to try it out?"
+  },
+  {
+    "speaker": "S04",
+    "session_id": 1,
+    "user_message": "I tried a new coffee blend from Ethiopia and it's quite invigorating, perfect for late-night study sessions.",
+    "agent_response": "Do you think you'll switch to that blend now?"
+  },
+  {
+    "speaker": "S04",
+    "session_id": 1,
+    "user_message": "My advisor recommended applying for the sedimentology workshop in France this summer, which sounds incredible.",
+    "agent_response": "Are you planning to apply?"
+  },
+  {
+    "speaker": "S04",
+    "session_id": 1,
+    "user_message": "I missed the webinar on seismology last night because of a network outage at home.",
+    "agent_response": "Will you be able to catch a replay?"
+  },
+  {
+    "speaker": "S04",
+    "session_id": 2,
+    "user_message": "I found a great deal on flights to the conference in Peru, saving me quite a bit of the travel grant money.",
+    "agent_response": "That's great news!"
+  },
+  {
+    "speaker": "S04",
+    "session_id": 2,
+    "user_message": "My landlord finally fixed the leaky faucet in the kitchen, but only after two weeks of reminders.",
+    "agent_response": "Glad you got it fixed eventually."
+  },
+  {
+    "speaker": "S04",
+    "session_id": 2,
+    "user_message": "I attended a guest lecture on volcanology, and the insights on basalt formations were fascinating.",
+    "agent_response": "Did it inspire any new ideas for your research?"
+  },
+  {
+    "speaker": "S04",
+    "session_id": 2,
+    "user_message": "I managed to map out the fieldwork schedule for the next quarter, hoping to avoid the rainy season.",
+    "agent_response": "That sounds like good planning."
+  },
+  {
+    "speaker": "S04",
+    "session_id": 2,
+    "user_message": "My camping gear needs a major overhaul before the next site visit, especially the tent.",
+    "agent_response": "Any specific upgrades you're considering?"
+  },
+  {
+    "speaker": "S04",
+    "session_id": 3,
+    "user_message": "I just realized I left my field journal in the lab, which means another late night trip back.",
+    "agent_response": "Is it a far trek to the lab?"
+  },
+  {
+    "speaker": "S04",
+    "session_id": 3,
+    "user_message": "The soil samples from last month's trip showed higher than expected carbon content.",
+    "agent_response": "Could this alter your analysis?"
+  },
+  {
+    "speaker": "S04",
+    "session_id": 3,
+    "user_message": "I started using a new app for organizing my references and citations, which is making things much more efficient.",
+    "agent_response": "Does it integrate well with your existing tools?"
+  },
+  {
+    "speaker": "S04",
+    "session_id": 3,
+    "user_message": "Finally managed to book a spot at the geology retreat next month, where I'll meet experts in tectonics.",
+    "agent_response": "Are you looking forward to meeting them?"
+  },
+  {
+    "speaker": "S04",
+    "session_id": 3,
+    "user_message": "I couldn't make it to the rock climbing session with my friends due to a last-minute seminar.",
+    "agent_response": "Do you think you'll be able to join another time?"
+  },
+  {
+    "speaker": "S04",
+    "session_id": 4,
+    "user_message": "A friend recommended trying out a local bakery's sourdough, which was surprisingly tangy.",
+    "agent_response": "Do you think it might become a new favorite?"
+  },
+  {
+    "speaker": "S04",
+    "session_id": 4,
+    "user_message": "The sand samples from Sahara showed some unexpected mineral deposits that require further analysis.",
+    "agent_response": "Does this mean more lab work for you?"
+  },
+  {
+    "speaker": "S04",
+    "session_id": 4,
+    "user_message": "My laptop battery life has been exceptionally poor since the last update, making field notes a hassle.",
+    "agent_response": "Have you considered contacting support?"
+  },
+  {
+    "speaker": "S04",
+    "session_id": 4,
+    "user_message": "I organized a study group for the upcoming stratigraphy exam, hoping it helps everyone prepare better.",
+    "agent_response": "How did the first session go?"
+  },
+  {
+    "speaker": "S04",
+    "session_id": 4,
+    "user_message": "I can't wait to try out the new climbing shoes I got on sale last week.",
+    "agent_response": "Is there a climbing trip planned soon?"
+  },
+  {
+    "speaker": "S04",
+    "session_id": 5,
+    "user_message": "The presentation on my thesis topic is scheduled for next Friday, and I'm finalizing my slides this weekend.",
+    "agent_response": "Are you feeling prepared for it?"
+  },
+  {
+    "speaker": "S04",
+    "session_id": 5,
+    "user_message": "I had to reschedule my meeting with the committee because of overlapping commitments.",
+    "agent_response": "Was it difficult to find a new date?"
+  },
+  {
+    "speaker": "S04",
+    "session_id": 5,
+    "user_message": "The new GIS software I'm testing is far more intuitive than the previous version.",
+    "agent_response": "Does it improve your workflow?"
+  },
+  {
+    "speaker": "S04",
+    "session_id": 5,
+    "user_message": "I discovered a small family-owned restaurant with the best lasagna I've had in ages.",
+    "agent_response": "Do you think you'll visit frequently?"
+  },
+  {
+    "speaker": "S04",
+    "session_id": 5,
+    "user_message": "Packing for the upcoming field trip, I realized my backpack needs replacement due to a torn strap.",
+    "agent_response": "Do you have time to get a new one before you leave?"
+  },
+  {
+    "speaker": "S04",
+    "session_id": 5,
+    "user_message": "I'm planning to spend the weekend reviewing core samples from the latest dig site.",
+    "agent_response": "Does that require any specific preparation?"
+  },
+  {
+    "speaker": "S04",
+    "session_id": 5,
+    "user_message": "My friends and I arranged a geology-themed movie night, starting with 'Dante's Peak'.",
+    "agent_response": "Are there any other films on the list?"
+  },
+  {
+    "speaker": "S04",
+    "session_id": 5,
+    "user_message": "I've been using the campus library more often for its quiet study spaces and resources.",
+    "agent_response": "Is it helping you focus better?"
+  },
+  {
+    "speaker": "S04",
+    "session_id": 5,
+    "user_message": "My thesis proposal finally received approval after the third revision.",
+    "agent_response": "That must be a relief!"
+  },
+  {
+    "speaker": "S04",
+    "session_id": 5,
+    "user_message": "I joined a local geology club to network with other enthusiasts and exchange ideas.",
+    "agent_response": "Have you attended any meetings yet?"
+  },
+  {
+    "speaker": "S05",
+    "session_id": 1,
+    "user_message": "I finally fixed that dishwasher leak after the landlord delayed till Friday. Had to buy a new valve myself.",
+    "agent_response": "Did it work out well?"
+  },
+  {
+    "speaker": "S05",
+    "session_id": 1,
+    "user_message": "Sophia's school is asking for parents to volunteer in the library every Wednesday. I'm considering it if my schedule permits.",
+    "agent_response": "Will that fit into your work week?"
+  },
+  {
+    "speaker": "S05",
+    "session_id": 1,
+    "user_message": "I tried a new brand of coffee today, called 'Plumber's Brew'. It's surprisingly good!",
+    "agent_response": "Is it your new favorite now?"
+  },
+  {
+    "speaker": "S05",
+    "session_id": 1,
+    "user_message": "James has been obsessed with building Lego spaceships lately. I ended up stepping on a few pieces last night.",
+    "agent_response": "Did it hurt?"
+  },
+  {
+    "speaker": "S05",
+    "session_id": 1,
+    "user_message": "Went to the hardware store today for some pipe fittings and forgot my wallet. Luckily, they know me and let me pay next time.",
+    "agent_response": "That's convenient!"
+  },
+  {
+    "speaker": "S05",
+    "session_id": 2,
+    "user_message": "On Monday, I had to fix a leaky pipe at Mrs. Hoffman's house. She's always offering tea, but I never have time.",
+    "agent_response": "Did you take her up on the offer this time?"
+  },
+  {
+    "speaker": "S05",
+    "session_id": 2,
+    "user_message": "Managed to get tickets for the family to see 'The Nutcracker' this December. Kids are excited!",
+    "agent_response": "Are they looking forward to the show?"
+  },
+  {
+    "speaker": "S05",
+    "session_id": 2,
+    "user_message": "I decided to start using a digital calendar to keep track of appointments. Paper was getting too cluttered.",
+    "agent_response": "Is it helping you stay organized?"
+  },
+  {
+    "speaker": "S05",
+    "session_id": 2,
+    "user_message": "We're thinking of repainting the kitchen over the weekend. The current green color is too dull.",
+    "agent_response": "Have you picked a new color yet?"
+  },
+  {
+    "speaker": "S05",
+    "session_id": 2,
+    "user_message": "The van broke down today, and I had to call a tow service. Seems like a transmission issue.",
+    "agent_response": "Is it getting repaired soon?"
+  },
+  {
+    "speaker": "S05",
+    "session_id": 3,
+    "user_message": "The community garden plot we got is thriving! Sophia's excited to plant some tomatoes next spring.",
+    "agent_response": "Is she enjoying gardening?"
+  },
+  {
+    "speaker": "S05",
+    "session_id": 3,
+    "user_message": "I found that old toolbox Dad gave me. It's perfect for storing the additional plumbing tools I've got now.",
+    "agent_response": "Does it bring back memories?"
+  },
+  {
+    "speaker": "S05",
+    "session_id": 3,
+    "user_message": "James had a karate tournament this weekend. He didn't win but he's proud of himself.",
+    "agent_response": "Did he have fun?"
+  },
+  {
+    "speaker": "S05",
+    "session_id": 3,
+    "user_message": "Decided to switch from cable to streaming services. Saves money and we watch shows on our schedule.",
+    "agent_response": "Has it been a good change?"
+  },
+  {
+    "speaker": "S05",
+    "session_id": 3,
+    "user_message": "Cooked a new dish using a recipe from an online cooking class. The kids surprisingly loved it!",
+    "agent_response": "What was the dish?"
+  },
+  {
+    "speaker": "S05",
+    "session_id": 4,
+    "user_message": "Visited the farmer's market on Sunday. Bought fresh apples for the kids' favorite pie.",
+    "agent_response": "Did they enjoy the pie?"
+  },
+  {
+    "speaker": "S05",
+    "session_id": 4,
+    "user_message": "Managed to reorganize the garage. Now I can actually park the van inside.",
+    "agent_response": "Was it a tough task?"
+  },
+  {
+    "speaker": "S05",
+    "session_id": 4,
+    "user_message": "The kids' favorite babysitter moved out of town last month. We've been looking for a replacement.",
+    "agent_response": "Any luck finding someone new?"
+  },
+  {
+    "speaker": "S05",
+    "session_id": 4,
+    "user_message": "I finally finished reading 'Plumbing for Pros'. Picked up some useful techniques I plan to try.",
+    "agent_response": "Will it change how you work?"
+  },
+  {
+    "speaker": "S05",
+    "session_id": 4,
+    "user_message": "Got a request from a cafe downtown to install new sinks in their kitchen. It's a big job but should be straightforward.",
+    "agent_response": "Can you fit it into your schedule?"
+  },
+  {
+    "speaker": "S05",
+    "session_id": 5,
+    "user_message": "The kids are getting really into chess lately. James beat me in a game yesterday!",
+    "agent_response": "Is it becoming a family activity?"
+  },
+  {
+    "speaker": "S05",
+    "session_id": 5,
+    "user_message": "I started using a new invoicing software. It's saving me so much time on paperwork.",
+    "agent_response": "Is it user-friendly?"
+  },
+  {
+    "speaker": "S05",
+    "session_id": 5,
+    "user_message": "Apparently, there's a plumbing expo in town next week. Might be worth checking out for new tools.",
+    "agent_response": "Are you planning to attend?"
+  },
+  {
+    "speaker": "S05",
+    "session_id": 5,
+    "user_message": "Sophia drew a picture of our house today and added a pool. Wishful thinking, but sweet.",
+    "agent_response": "Does she often dream big?"
+  },
+  {
+    "speaker": "S05",
+    "session_id": 5,
+    "user_message": "Joined a book club last month. We're currently discussing a mystery novel that’s really intriguing.",
+    "agent_response": "Are you enjoying the discussions?"
+  },
+  {
+    "speaker": "S05",
+    "session_id": 5,
+    "user_message": "Last night, I accidentally left the garden hose on, and the backyard flooded. Need to be more careful.",
+    "agent_response": "Was it a big mess?"
+  },
+  {
+    "speaker": "S05",
+    "session_id": 5,
+    "user_message": "I've been testing out a new type of pipe sealant on my jobs. It's supposed to be more durable.",
+    "agent_response": "Is it living up to the claims?"
+  },
+  {
+    "speaker": "S05",
+    "session_id": 5,
+    "user_message": "Thinking of planning a weekend camping trip with the kids next month. They love the outdoors.",
+    "agent_response": "Do you have a destination in mind?"
+  },
+  {
+    "speaker": "S05",
+    "session_id": 5,
+    "user_message": "Recently bought a new ergonomic seat cover for the van. It's quite comfortable.",
+    "agent_response": "Is it making drives easier?"
+  },
+  {
+    "speaker": "S06",
+    "session_id": 1,
+    "user_message": "I spent all Sunday rearranging the mystery section, and now I can't find the Agatha Christie books.",
+    "agent_response": "Did you find a better spot for them?"
+  },
+  {
+    "speaker": "S06",
+    "session_id": 1,
+    "user_message": "Our new local author is doing a signing on Saturday, but I'm worried about the crowd.",
+    "agent_response": "Will you set up a queue system?"
+  },
+  {
+    "speaker": "S06",
+    "session_id": 1,
+    "user_message": "I finally started reading that biography of Marie Curie I've had for years.",
+    "agent_response": "Are you enjoying it so far?"
+  },
+  {
+    "speaker": "S06",
+    "session_id": 1,
+    "user_message": "I had to deal with a leaky pipe in the shop's restroom yesterday.",
+    "agent_response": "Did you manage to fix it quickly?"
+  },
+  {
+    "speaker": "S06",
+    "session_id": 1,
+    "user_message": "There's a dog that visits the shop every afternoon with its owner. People love it.",
+    "agent_response": "Have you considered making it a shop mascot?"
+  },
+  {
+    "speaker": "S06",
+    "session_id": 2,
+    "user_message": "The coffee machine at the shop broke down again, right after I made a cup.",
+    "agent_response": "Is it under warranty?"
+  },
+  {
+    "speaker": "S06",
+    "session_id": 2,
+    "user_message": "I ordered twice as many copies of the new fantasy series as last time.",
+    "agent_response": "Are fantasy books popular with your customers?"
+  },
+  {
+    "speaker": "S06",
+    "session_id": 2,
+    "user_message": "I started reading 'Pride and Prejudice' a while ago, but I'm still on chapter two.",
+    "agent_response": "Is it the language that's slowing you down?"
+  },
+  {
+    "speaker": "S06",
+    "session_id": 2,
+    "user_message": "I had to step in for an absent employee during our busiest hour on Wednesday.",
+    "agent_response": "Did everything run smoothly?"
+  },
+  {
+    "speaker": "S06",
+    "session_id": 2,
+    "user_message": "I prefer the bookshop quiet, but some people like the background music we play.",
+    "agent_response": "Have you considered customer feedback for the music choice?"
+  },
+  {
+    "speaker": "S06",
+    "session_id": 3,
+    "user_message": "I had to replace the light bulbs again in the back of the shop.",
+    "agent_response": "Are you using LED bulbs now?"
+  },
+  {
+    "speaker": "S06",
+    "session_id": 3,
+    "user_message": "I'm planning to host a book club for introverts on Tuesday evenings.",
+    "agent_response": "How many people have signed up so far?"
+  },
+  {
+    "speaker": "S06",
+    "session_id": 3,
+    "user_message": "The new shipment of bookmarks came in with the wrong design.",
+    "agent_response": "Will the supplier replace them?"
+  },
+  {
+    "speaker": "S06",
+    "session_id": 3,
+    "user_message": "The staff gave me a surprise birthday gift—a rare first edition of my favorite novel.",
+    "agent_response": "Were you expecting any gift at all?"
+  },
+  {
+    "speaker": "S06",
+    "session_id": 3,
+    "user_message": "I dislike it when customers use the bookshop as a place to kill time on their phones.",
+    "agent_response": "Have you thought of a no-phone policy?"
+  },
+  {
+    "speaker": "S06",
+    "session_id": 4,
+    "user_message": "After months of searching, I finally found an out-of-print book for a regular customer.",
+    "agent_response": "Were they pleased with your effort?"
+  },
+  {
+    "speaker": "S06",
+    "session_id": 4,
+    "user_message": "I need to expand the shop's poetry section, but I’m unsure what to include.",
+    "agent_response": "Have you asked for customer recommendations?"
+  },
+  {
+    "speaker": "S06",
+    "session_id": 4,
+    "user_message": "I accidentally ordered three copies of the same dictionary.",
+    "agent_response": "Can you return the extra copies?"
+  },
+  {
+    "speaker": "S06",
+    "session_id": 4,
+    "user_message": "One of my regulars gave me a homemade pie as a thank you last week.",
+    "agent_response": "Do you often get gestures like that?"
+  },
+  {
+    "speaker": "S06",
+    "session_id": 4,
+    "user_message": "I dislike it when people ask for discounts at the shop without a good reason.",
+    "agent_response": "Have you considered a loyalty program instead?"
+  },
+  {
+    "speaker": "S06",
+    "session_id": 5,
+    "user_message": "I signed up for a local library's slow reading club over the weekend.",
+    "agent_response": "Are you looking forward to your first meeting?"
+  },
+  {
+    "speaker": "S06",
+    "session_id": 5,
+    "user_message": "I had to send three boxes of damaged books back to the publisher.",
+    "agent_response": "Will they issue replacements?"
+  },
+  {
+    "speaker": "S06",
+    "session_id": 5,
+    "user_message": "I spent a quiet afternoon trying to reorganize my personal book collection at home.",
+    "agent_response": "Do you have any specific system for organizing them?"
+  },
+  {
+    "speaker": "S06",
+    "session_id": 5,
+    "user_message": "The new cashier I hired starts her first shift next week.",
+    "agent_response": "Are you planning a training session for her?"
+  },
+  {
+    "speaker": "S06",
+    "session_id": 5,
+    "user_message": "I enjoy the quiet moments before opening the shop when it’s just me and the books.",
+    "agent_response": "Is that a good time for planning the day?"
+  },
+  {
+    "speaker": "S06",
+    "session_id": 5,
+    "user_message": "A customer recommended a podcast about independent bookshops, which I started listening to.",
+    "agent_response": "Is it offering any useful tips?"
+  },
+  {
+    "speaker": "S06",
+    "session_id": 5,
+    "user_message": "I picked up a book on mindfulness to help manage my stress.",
+    "agent_response": "Have you started reading it yet?"
+  },
+  {
+    "speaker": "S06",
+    "session_id": 5,
+    "user_message": "I find it difficult to attend book fairs due to the large crowds.",
+    "agent_response": "Do you send someone else from the shop instead?"
+  },
+  {
+    "speaker": "S06",
+    "session_id": 5,
+    "user_message": "I spent my day off exploring a new independent bookstore an hour away from here.",
+    "agent_response": "Did you find any inspiration there?"
+  },
+  {
+    "speaker": "S06",
+    "session_id": 5,
+    "user_message": "I received a thank you letter from a customer for a book recommendation I made months ago.",
+    "agent_response": "Do you often get personal feedback like that?"
+  },
+  {
+    "speaker": "S07",
+    "session_id": 1,
+    "user_message": "I spent my first weekend here exploring the local coffee shops and found a gem called Blue Bean Cafe.",
+    "agent_response": "Did you have a favorite drink there?"
+  },
+  {
+    "speaker": "S07",
+    "session_id": 1,
+    "user_message": "The public transportation here is more reliable than what I'm used to, which is a relief.",
+    "agent_response": "Have you found a good route to work?"
+  },
+  {
+    "speaker": "S07",
+    "session_id": 1,
+    "user_message": "My new apartment's dishwasher started leaking Tuesday and the landlord says it'll be fixed by Friday.",
+    "agent_response": "Did you manage to cope without it?"
+  },
+  {
+    "speaker": "S07",
+    "session_id": 1,
+    "user_message": "I've committed to running every morning in the nearby park to stay fit.",
+    "agent_response": "Do you enjoy the park's scenery?"
+  },
+  {
+    "speaker": "S07",
+    "session_id": 1,
+    "user_message": "I miss my old friends, but I've started a weekly virtual trivia night with them.",
+    "agent_response": "Does it help you stay connected?"
+  },
+  {
+    "speaker": "S07",
+    "session_id": 2,
+    "user_message": "I am pleasantly surprised by the number of bookshops in this city, I might need a bigger shelf soon.",
+    "agent_response": "Have you picked up any interesting finds?"
+  },
+  {
+    "speaker": "S07",
+    "session_id": 2,
+    "user_message": "Lunch at the office cafeteria was surprisingly good today; the chef makes an amazing veggie stir-fry.",
+    "agent_response": "Is it a regular special?"
+  },
+  {
+    "speaker": "S07",
+    "session_id": 2,
+    "user_message": "The quarterly review went well and my supervisor appreciated my analysis on the recent sales data.",
+    "agent_response": "Did you feel prepared for it?"
+  },
+  {
+    "speaker": "S07",
+    "session_id": 2,
+    "user_message": "I finally joined a local yoga studio and it's been helping me destress from work.",
+    "agent_response": "Are the instructors supportive?"
+  },
+  {
+    "speaker": "S07",
+    "session_id": 2,
+    "user_message": "I've started tracking my expenses more closely using a budget app after the move.",
+    "agent_response": "Is the app effective for you?"
+  },
+  {
+    "speaker": "S07",
+    "session_id": 3,
+    "user_message": "Met a neighbor who's also a data analyst; they made some great recommendations for local tech meetups.",
+    "agent_response": "Are you planning to attend any soon?"
+  },
+  {
+    "speaker": "S07",
+    "session_id": 3,
+    "user_message": "I finally got my new driver's license after waiting at the DMV for almost 3 hours.",
+    "agent_response": "Glad you got that sorted."
+  },
+  {
+    "speaker": "S07",
+    "session_id": 3,
+    "user_message": "The air conditioning broke down on what felt like the hottest day so far, but fortunately, it was repaired quickly.",
+    "agent_response": "That must have been a relief."
+  },
+  {
+    "speaker": "S07",
+    "session_id": 3,
+    "user_message": "I cooked a new recipe for lemon chicken last night that turned out better than expected.",
+    "agent_response": "Do you enjoy cooking?"
+  },
+  {
+    "speaker": "S07",
+    "session_id": 3,
+    "user_message": "The company's wellness program includes an option for subsidized gym memberships, which I think I'll take advantage of.",
+    "agent_response": "Does the gym offer classes you like?"
+  },
+  {
+    "speaker": "S07",
+    "session_id": 4,
+    "user_message": "I've set a goal to improve my SQL skills this quarter and started an online course.",
+    "agent_response": "Is the course comprehensive?"
+  },
+  {
+    "speaker": "S07",
+    "session_id": 4,
+    "user_message": "Out of all the places I've tried, the downtown dumpling shop has become my go-to for a quick lunch.",
+    "agent_response": "What do you like about it?"
+  },
+  {
+    "speaker": "S07",
+    "session_id": 4,
+    "user_message": "Managed to finish the latest thriller novel before the weekend; I couldn't put it down.",
+    "agent_response": "What made it so gripping?"
+  },
+  {
+    "speaker": "S07",
+    "session_id": 4,
+    "user_message": "The team is having an outing to the local escape room next weekend, which should be interesting.",
+    "agent_response": "Have you done an escape room before?"
+  },
+  {
+    "speaker": "S07",
+    "session_id": 4,
+    "user_message": "The office held a bake sale to raise funds for charity, and I baked chocolate chip cookies.",
+    "agent_response": "Did they sell well?"
+  },
+  {
+    "speaker": "S07",
+    "session_id": 5,
+    "user_message": "I finally unpacked the last box in my apartment; it feels more like home now.",
+    "agent_response": "Do you feel settled in?"
+  },
+  {
+    "speaker": "S07",
+    "session_id": 5,
+    "user_message": "Friday night pizza is becoming a tradition; there's a great spot around the corner.",
+    "agent_response": "Do they have a favorite topping?"
+  },
+  {
+    "speaker": "S07",
+    "session_id": 5,
+    "user_message": "The city's art museum had a free entry day on Saturday, and I enjoyed an exhibit on impressionism.",
+    "agent_response": "Did you learn anything new?"
+  },
+  {
+    "speaker": "S07",
+    "session_id": 5,
+    "user_message": "I volunteered for the company's mentorship program to help new hires settle in.",
+    "agent_response": "Have you been paired with someone yet?"
+  },
+  {
+    "speaker": "S07",
+    "session_id": 5,
+    "user_message": "The local library offers free workshops, and I'm attending one on digital storytelling next week.",
+    "agent_response": "Are you looking forward to it?"
+  },
+  {
+    "speaker": "S07",
+    "session_id": 5,
+    "user_message": "I noticed my morning commute is significantly quicker if I leave 15 minutes earlier.",
+    "agent_response": "Will you change your routine?"
+  },
+  {
+    "speaker": "S07",
+    "session_id": 5,
+    "user_message": "I attended my first book club meeting and we discussed a fascinating historical novel.",
+    "agent_response": "Is the group friendly?"
+  },
+  {
+    "speaker": "S07",
+    "session_id": 5,
+    "user_message": "I've started bringing lunch from home more often after getting a new recipe book.",
+    "agent_response": "Any new favorite dish?"
+  },
+  {
+    "speaker": "S07",
+    "session_id": 5,
+    "user_message": "The local farmer's market has become a staple for my weekend shopping.",
+    "agent_response": "Do you have a favorite stall?"
+  },
+  {
+    "speaker": "S07",
+    "session_id": 5,
+    "user_message": "I signed up for a city-wide data hackathon next month to meet other analysts.",
+    "agent_response": "Are you preparing for it?"
+  },
+  {
+    "speaker": "S08",
+    "session_id": 1,
+    "user_message": "I finally got the new knives I ordered last month, but they don't feel balanced in my hand.",
+    "agent_response": "Will you return them?"
+  },
+  {
+    "speaker": "S08",
+    "session_id": 1,
+    "user_message": "The restaurant's walk-in freezer broke down last night, so I had to move everything to a friend's catering space.",
+    "agent_response": "Is your freezer fixed now?"
+  },
+  {
+    "speaker": "S08",
+    "session_id": 1,
+    "user_message": "I can't stop thinking about a new dish idea: a lavender-infused panna cotta with citrus glaze.",
+    "agent_response": "Will you try it out this week?"
+  },
+  {
+    "speaker": "S08",
+    "session_id": 1,
+    "user_message": "The sous-chef called in sick again, so I've been covering both our stations.",
+    "agent_response": "Are you managing okay?"
+  },
+  {
+    "speaker": "S08",
+    "session_id": 1,
+    "user_message": "After work, I've been trying to relax with a bit of meditation, but my mind races too much.",
+    "agent_response": "Have you tried guided sessions?"
+  },
+  {
+    "speaker": "S08",
+    "session_id": 2,
+    "user_message": "I finally finished reading that cookbook on modern French cuisine, and it's given me a ton of inspiration.",
+    "agent_response": "What dish will you try first?"
+  },
+  {
+    "speaker": "S08",
+    "session_id": 2,
+    "user_message": "The dishwasher started leaking Tuesday and the landlord says Friday is the soonest he can send someone.",
+    "agent_response": "How are you managing without it?"
+  },
+  {
+    "speaker": "S08",
+    "session_id": 2,
+    "user_message": "I stumbled upon a small farmer's market selling the freshest heirloom tomatoes yesterday.",
+    "agent_response": "Did you get some for the restaurant?"
+  },
+  {
+    "speaker": "S08",
+    "session_id": 2,
+    "user_message": "I've been experimenting with a chocolate ganache recipe, but I can't get the consistency right.",
+    "agent_response": "What part is troubling you?"
+  },
+  {
+    "speaker": "S08",
+    "session_id": 2,
+    "user_message": "I'm thinking of planting some herbs in the tiny balcony garden to use in my dishes.",
+    "agent_response": "Which herbs are you considering?"
+  },
+  {
+    "speaker": "S08",
+    "session_id": 3,
+    "user_message": "The oven at home keeps burning one side of my sourdough loaves.",
+    "agent_response": "Have you checked the temperature settings?"
+  },
+  {
+    "speaker": "S08",
+    "session_id": 3,
+    "user_message": "I received an invitation to speak at a culinary school next month, which is exciting but nerve-wracking.",
+    "agent_response": "Will you accept the invitation?"
+  },
+  {
+    "speaker": "S08",
+    "session_id": 3,
+    "user_message": "Lately, I've been missing the quiet early mornings before the city wakes up.",
+    "agent_response": "Can you adjust your schedule to enjoy them again?"
+  },
+  {
+    "speaker": "S08",
+    "session_id": 3,
+    "user_message": "Last night, some guests sent back my signature dish claiming it was too spicy.",
+    "agent_response": "Did you make any recipe adjustments?"
+  },
+  {
+    "speaker": "S08",
+    "session_id": 3,
+    "user_message": "I've been trying to cut back on caffeine, but the midday slump is making it difficult.",
+    "agent_response": "Have you considered alternatives like herbal tea?"
+  },
+  {
+    "speaker": "S08",
+    "session_id": 4,
+    "user_message": "My neighbor gave me a jar of homemade kimchi, and I’m thinking of using it in a new dish.",
+    "agent_response": "What kind of dish do you have in mind?"
+  },
+  {
+    "speaker": "S08",
+    "session_id": 4,
+    "user_message": "The local food magazine wants to feature our restaurant in the spring issue.",
+    "agent_response": "Have you decided what you'll showcase?"
+  },
+  {
+    "speaker": "S08",
+    "session_id": 4,
+    "user_message": "I found myself humming the tune from my favorite childhood cartoon while cooking today.",
+    "agent_response": "Does it bring back good memories?"
+  },
+  {
+    "speaker": "S08",
+    "session_id": 4,
+    "user_message": "One of my older recipes has started trending on social media, which is a nice surprise.",
+    "agent_response": "Which recipe is it?"
+  },
+  {
+    "speaker": "S08",
+    "session_id": 4,
+    "user_message": "I'm determined to learn how to make the perfect risotto by the end of this month.",
+    "agent_response": "How is your progress going so far?"
+  },
+  {
+    "speaker": "S08",
+    "session_id": 5,
+    "user_message": "I met a food critic last night, and she seemed genuinely impressed by our tasting menu.",
+    "agent_response": "Did she mention when her review might come out?"
+  },
+  {
+    "speaker": "S08",
+    "session_id": 5,
+    "user_message": "I keep waking up at 3 AM, even though I've tried every sleep remedy I can think of.",
+    "agent_response": "Have you considered speaking to a sleep specialist?"
+  },
+  {
+    "speaker": "S08",
+    "session_id": 5,
+    "user_message": "I found a new artisan bakery that makes croissants reminiscent of those I had in Paris.",
+    "agent_response": "Will you visit them regularly now?"
+  },
+  {
+    "speaker": "S08",
+    "session_id": 5,
+    "user_message": "My old friend from culinary school is coming to visit next weekend, and we plan to cook together like old times.",
+    "agent_response": "Do you know what you'll cook yet?"
+  },
+  {
+    "speaker": "S08",
+    "session_id": 5,
+    "user_message": "I've been tasked with creating a vegetarian version of our most popular dish, but I'm struggling to maintain the same depth of flavor.",
+    "agent_response": "Have you tried testing it with umami-rich ingredients?"
+  },
+  {
+    "speaker": "S08",
+    "session_id": 5,
+    "user_message": "Some of our regulars surprised us with a thank-you card and a bottle of wine.",
+    "agent_response": "Did it make your day?"
+  },
+  {
+    "speaker": "S08",
+    "session_id": 5,
+    "user_message": "I keep a small notebook in my apron to jot down new ingredient pairings whenever inspiration strikes.",
+    "agent_response": "Does it help spur more creativity in your cooking?"
+  },
+  {
+    "speaker": "S08",
+    "session_id": 5,
+    "user_message": "Every so often, I wonder if I should write a cookbook, but finding the time seems impossible.",
+    "agent_response": "Would you consider doing it if you found help with the writing process?"
+  },
+  {
+    "speaker": "S09",
+    "session_id": 1,
+    "user_message": "I finally finished that landscape painting of the old railway station this weekend.",
+    "agent_response": "Was it challenging to capture the details?"
+  },
+  {
+    "speaker": "S09",
+    "session_id": 1,
+    "user_message": "I had a group of school children visit the museum today, and they were so fascinated by the T-Rex exhibit.",
+    "agent_response": "How did you manage their excitement?"
+  },
+  {
+    "speaker": "S09",
+    "session_id": 1,
+    "user_message": "I usually work on my paintings in the shed at the back of my house during weekends.",
+    "agent_response": "Is the shed well-equipped for your needs?"
+  },
+  {
+    "speaker": "S09",
+    "session_id": 1,
+    "user_message": "The art supply store had a sale, so I stocked up on some canvas and new brushes.",
+    "agent_response": "Did you find everything you needed?"
+  },
+  {
+    "speaker": "S09",
+    "session_id": 1,
+    "user_message": "I had to give a tour about the Renaissance paintings; it’s always my favorite section.",
+    "agent_response": "What draws you to that period?"
+  },
+  {
+    "speaker": "S09",
+    "session_id": 2,
+    "user_message": "I’m planning a weekend getaway to the countryside to find new painting inspiration.",
+    "agent_response": "Do you have a specific place in mind?"
+  },
+  {
+    "speaker": "S09",
+    "session_id": 2,
+    "user_message": "I forgot to bring a sandwich today, so I had to grab something from the museum café.",
+    "agent_response": "Did you find something you liked?"
+  },
+  {
+    "speaker": "S09",
+    "session_id": 2,
+    "user_message": "My nephew is visiting this afternoon; he loves learning about dinosaurs.",
+    "agent_response": "Will you be showing him around the museum?"
+  },
+  {
+    "speaker": "S09",
+    "session_id": 2,
+    "user_message": "I just completed a portrait of my grandmother; she was thrilled with it.",
+    "agent_response": "Was it a gift for a special occasion?"
+  },
+  {
+    "speaker": "S09",
+    "session_id": 2,
+    "user_message": "I prefer using oil paints over acrylics because they blend better and have richer colors.",
+    "agent_response": "Do you find them harder to work with?"
+  },
+  {
+    "speaker": "S09",
+    "session_id": 3,
+    "user_message": "A visitor asked a very detailed question about the impressionists today, and it was a great discussion.",
+    "agent_response": "Did you enjoy sharing your insights?"
+  },
+  {
+    "speaker": "S09",
+    "session_id": 3,
+    "user_message": "I always visit the local farmers market on Saturdays for fresh produce.",
+    "agent_response": "Do you have a favorite stall or vendor?"
+  },
+  {
+    "speaker": "S09",
+    "session_id": 3,
+    "user_message": "I’m considering taking an art class to improve my painting techniques.",
+    "agent_response": "What area do you want to focus on?"
+  },
+  {
+    "speaker": "S09",
+    "session_id": 3,
+    "user_message": "Hosting a family dinner on Sunday, so I'll be busy preparing all day.",
+    "agent_response": "Do you have a special dish you’re planning to make?"
+  },
+  {
+    "speaker": "S09",
+    "session_id": 3,
+    "user_message": "Our museum is planning a new exhibit on ancient civilizations, and I'm quite excited about it.",
+    "agent_response": "Will you be involved in its setup?"
+  },
+  {
+    "speaker": "S09",
+    "session_id": 4,
+    "user_message": "I’ve been experimenting with watercolors lately, and it’s definitely a learning curve.",
+    "agent_response": "How different is it from your usual style?"
+  },
+  {
+    "speaker": "S09",
+    "session_id": 4,
+    "user_message": "The museum installed a new lighting system today; it really enhances the display of sculptures.",
+    "agent_response": "Does it change the atmosphere significantly?"
+  },
+  {
+    "speaker": "S09",
+    "session_id": 4,
+    "user_message": "I accidentally spilled turpentine in the studio, and the smell was overpowering.",
+    "agent_response": "Were you able to clean it up easily?"
+  },
+  {
+    "speaker": "S09",
+    "session_id": 4,
+    "user_message": "My friends and I are going to an art gallery opening this Friday evening.",
+    "agent_response": "Are you familiar with the artist's work?"
+  },
+  {
+    "speaker": "S09",
+    "session_id": 4,
+    "user_message": "I’ve started sketching urban scenes during my lunch breaks; it’s a refreshing change.",
+    "agent_response": "Does it help clear your mind during the day?"
+  },
+  {
+    "speaker": "S09",
+    "session_id": 5,
+    "user_message": "During a busy tour, I lost my voice for a bit; I need to pace myself better.",
+    "agent_response": "Did you manage to finish the tour?"
+  },
+  {
+    "speaker": "S09",
+    "session_id": 5,
+    "user_message": "I found a fascinating podcast about art history that I listened to on the way to work.",
+    "agent_response": "Did you learn something new from it?"
+  },
+  {
+    "speaker": "S09",
+    "session_id": 5,
+    "user_message": "The museum's new exhibit opening went smoothly, and the visitors seemed impressed.",
+    "agent_response": "Were there many attendees?"
+  },
+  {
+    "speaker": "S09",
+    "session_id": 5,
+    "user_message": "I’m planning on painting a series based on classic movie scenes next.",
+    "agent_response": "Do you have a particular film you're starting with?"
+  },
+  {
+    "speaker": "S09",
+    "session_id": 5,
+    "user_message": "I had to help set up the museum’s annual charity event, and it was fun to be involved.",
+    "agent_response": "Is the event popular in your community?"
+  },
+  {
+    "speaker": "S09",
+    "session_id": 5,
+    "user_message": "My favorite coffee shop just introduced a new seasonal brew that I’m really enjoying.",
+    "agent_response": "Is it something you’d recommend?"
+  },
+  {
+    "speaker": "S09",
+    "session_id": 5,
+    "user_message": "I re-arranged my painting supplies to make the weekend sessions more efficient.",
+    "agent_response": "Did it make a noticeable difference?"
+  },
+  {
+    "speaker": "S09",
+    "session_id": 5,
+    "user_message": "I’m reading a fascinating book about the lives of famous artists; it’s really inspiring.",
+    "agent_response": "Does it influence your own art?"
+  },
+  {
+    "speaker": "S09",
+    "session_id": 5,
+    "user_message": "My neighbor’s cat keeps wandering into my garden, and it’s become a little mascot for my painting sessions.",
+    "agent_response": "Does it stay while you paint?"
+  },
+  {
+    "speaker": "S09",
+    "session_id": 5,
+    "user_message": "I discovered a new art supply shop downtown, and their selection is remarkable.",
+    "agent_response": "Will you be visiting again soon?"
+  },
+  {
+    "speaker": "S10",
+    "session_id": 1,
+    "user_message": "I found a stray paperclip in Igor's water bowl—probably from all these tax forms flying around.",
+    "agent_response": "Did Igor seem bothered by it?"
+  },
+  {
+    "speaker": "S10",
+    "session_id": 1,
+    "user_message": "My neighbor forwards me cat memes almost daily—it’s a highlight among all the dense ledgers.",
+    "agent_response": "Which one was your favorite?"
+  },
+  {
+    "speaker": "S10",
+    "session_id": 1,
+    "user_message": "Finally managed to switch to decaf after noon; the jitters were getting in the way of my spreadsheet focus.",
+    "agent_response": "Do you feel more focused now?"
+  },
+  {
+    "speaker": "S10",
+    "session_id": 1,
+    "user_message": "I ordered a new ergonomic chair since my back started aching from all the desk work.",
+    "agent_response": "Has it arrived yet?"
+  },
+  {
+    "speaker": "S10",
+    "session_id": 1,
+    "user_message": "Igor thinks my stacks of financial paperwork are a new playground; he’s been knocking them over all week.",
+    "agent_response": "Have you found a solution?"
+  },
+  {
+    "speaker": "S10",
+    "session_id": 2,
+    "user_message": "I keep forgetting to water the plants on the balcony, but they seem to have survived my negligence so far.",
+    "agent_response": "Are they resilient types?"
+  },
+  {
+    "speaker": "S10",
+    "session_id": 2,
+    "user_message": "Switched to cereal for dinner last night—didn’t have the energy to cook with tax season in full swing.",
+    "agent_response": "Was it satisfying enough?"
+  },
+  {
+    "speaker": "S10",
+    "session_id": 2,
+    "user_message": "My alarm clock broke, so Igor has been my new wake-up call—he's surprisingly punctual.",
+    "agent_response": "Does he wake you up at the same time?"
+  },
+  {
+    "speaker": "S10",
+    "session_id": 2,
+    "user_message": "Got a call from my sister; she’s planning to visit next month and meet Igor for the first time.",
+    "agent_response": "Are you looking forward to it?"
+  },
+  {
+    "speaker": "S10",
+    "session_id": 2,
+    "user_message": "The dishwasher started leaking Tuesday and the landlord says Friday is the earliest he can fix it.",
+    "agent_response": "How are you managing for now?"
+  },
+  {
+    "speaker": "S10",
+    "session_id": 3,
+    "user_message": "I try to squeeze in a quick jog before diving into numbers; helps clear the mental fog a bit.",
+    "agent_response": "How often do you manage that?"
+  },
+  {
+    "speaker": "S10",
+    "session_id": 3,
+    "user_message": "Picked up a new mystery novel for the rare quiet evenings when tax docs aren’t calling my name.",
+    "agent_response": "Have you started it yet?"
+  },
+  {
+    "speaker": "S10",
+    "session_id": 3,
+    "user_message": "Devoured a bag of trail mix during yesterday’s marathon audit session—a rare indulgence.",
+    "agent_response": "Was it worth the indulgence?"
+  },
+  {
+    "speaker": "S10",
+    "session_id": 3,
+    "user_message": "Igor has taken to sleeping on my laptop; it’s like he knows where I want to work.",
+    "agent_response": "Does he make it hard to start working?"
+  },
+  {
+    "speaker": "S10",
+    "session_id": 3,
+    "user_message": "Signed up for an online cooking class; thought it'd be a change from my usual grab-and-go meals.",
+    "agent_response": "What’s the first dish you’ll learn?"
+  },
+  {
+    "speaker": "S10",
+    "session_id": 4,
+    "user_message": "Finally organized my bookshelf, though Igor keeps poking around the lower shelves.",
+    "agent_response": "Did he manage to disrupt anything?"
+  },
+  {
+    "speaker": "S10",
+    "session_id": 4,
+    "user_message": "Got new blinds for the living room; the sunlight was making the screen glare unbearable.",
+    "agent_response": "Have they improved the lighting?"
+  },
+  {
+    "speaker": "S10",
+    "session_id": 4,
+    "user_message": "I had to get a new account book for a client who’s notoriously picky about paper quality.",
+    "agent_response": "Did you find one that suits their taste?"
+  },
+  {
+    "speaker": "S10",
+    "session_id": 4,
+    "user_message": "Igor seems fascinated by birds outside the window; he’s my little bird-watching companion.",
+    "agent_response": "Does he spend a lot of time watching them?"
+  },
+  {
+    "speaker": "S10",
+    "session_id": 4,
+    "user_message": "I keep misplacing pens, so I just bought them in bulk—it’s a small victory over chaos.",
+    "agent_response": "Has the bulk purchase helped?"
+  },
+  {
+    "speaker": "S10",
+    "session_id": 5,
+    "user_message": "Finally moved my filing cabinet to the corner so Igor can’t jump on it anymore.",
+    "agent_response": "Has it curbed his curiosity?"
+  },
+  {
+    "speaker": "S10",
+    "session_id": 5,
+    "user_message": "I started keeping a bowl of fresh apples on the table; they’re a convenient snack while working.",
+    "agent_response": "Are apples your usual choice of snack?"
+  },
+  {
+    "speaker": "S10",
+    "session_id": 5,
+    "user_message": "Dry cleaning piled up since I’ve been buried under tax submissions; I’ll tackle it over the weekend.",
+    "agent_response": "Have you planned a drop-off schedule?"
+  },
+  {
+    "speaker": "S10",
+    "session_id": 5,
+    "user_message": "My music playlist is a lifesaver during long tax return entries; it’s mostly jazz and classical.",
+    "agent_response": "Do they help you concentrate?"
+  },
+  {
+    "speaker": "S10",
+    "session_id": 5,
+    "user_message": "Igor knocked a vase off the table; thankfully, it didn’t shatter, just rolled onto the carpet.",
+    "agent_response": "Was Igor startled by the incident?"
+  },
+  {
+    "speaker": "S10",
+    "session_id": 5,
+    "user_message": "I've been experimenting with cold brew coffee; it’s surprisingly refreshing during afternoon slumps.",
+    "agent_response": "Have you perfected the recipe?"
+  },
+  {
+    "speaker": "S10",
+    "session_id": 1,
+    "user_message": "I took a brief walk to clear my head, but I still have that one client who insists on endless email chains.",
+    "agent_response": "Does anything help with those interactions?"
+  },
+  {
+    "speaker": "S10",
+    "session_id": 2,
+    "user_message": "I finally tackled the cluttered drawer full of expired coupons and old receipts.",
+    "agent_response": "Did you find anything unexpected?"
+  },
+  {
+    "speaker": "S10",
+    "session_id": 3,
+    "user_message": "Igor has a new habit of pawing at my cereal bowl; seems like he wants to join in.",
+    "agent_response": "Have you had to change your breakfast routine?"
+  },
+  {
+    "speaker": "S10",
+    "session_id": 4,
+    "user_message": "The microwave made a strange noise, so I had oatmeal cold this morning.",
+    "agent_response": "Is the microwave still functional?"
+  },
+  {
+    "speaker": "S11",
+    "session_id": 1,
+    "user_message": "I had to bench Tom for Friday's game, his grades took a hit this semester.",
+    "agent_response": "How did he take that?"
+  },
+  {
+    "speaker": "S11",
+    "session_id": 1,
+    "user_message": "The school board finally approved funding for new helmets; our old ones were from before I started coaching.",
+    "agent_response": "When do the new helmets arrive?"
+  },
+  {
+    "speaker": "S11",
+    "session_id": 1,
+    "user_message": "My knee flared up again yesterday during practice, I'm considering scheduling that surgery after the season ends.",
+    "agent_response": "How long is the recovery period?"
+  },
+  {
+    "speaker": "S11",
+    "session_id": 1,
+    "user_message": "I spent all evening reviewing game footage, but our defense still needs work.",
+    "agent_response": "What do you plan to change?"
+  },
+  {
+    "speaker": "S11",
+    "session_id": 1,
+    "user_message": "My wife wants us to plan a vacation for spring break, but I'm worried about leaving the team.",
+    "agent_response": "Have you discussed it with the team?"
+  },
+  {
+    "speaker": "S11",
+    "session_id": 2,
+    "user_message": "I burnt my toast this morning because I was grading papers and lost track of time.",
+    "agent_response": "Did you get the grades finished?"
+  },
+  {
+    "speaker": "S11",
+    "session_id": 2,
+    "user_message": "After practice, I usually unwind with a classic football movie, but last night I fell asleep before it started.",
+    "agent_response": "Which movie were you planning to watch?"
+  },
+  {
+    "speaker": "S11",
+    "session_id": 2,
+    "user_message": "I tried a new knee brace, but it didn’t fit right and now my knee's more swollen.",
+    "agent_response": "Will you try a different brace?"
+  },
+  {
+    "speaker": "S11",
+    "session_id": 2,
+    "user_message": "One of my players gave me a hand-drawn card for my birthday yesterday, it really made my day.",
+    "agent_response": "What was on the card?"
+  },
+  {
+    "speaker": "S11",
+    "session_id": 2,
+    "user_message": "My son has been teaching me how to use those fancy spreadsheets for organizing team stats.",
+    "agent_response": "Is it helping with your team management?"
+  },
+  {
+    "speaker": "S11",
+    "session_id": 3,
+    "user_message": "I finally replaced the old lawnmower, the grass was getting embarrassingly tall.",
+    "agent_response": "How does the new one perform?"
+  },
+  {
+    "speaker": "S11",
+    "session_id": 3,
+    "user_message": "I accidentally scheduled two parent meetings at the same time, had to do some fast talking.",
+    "agent_response": "Were the parents understanding?"
+  },
+  {
+    "speaker": "S11",
+    "session_id": 3,
+    "user_message": "The school cafeteria changed their supplier, and now the coffee tastes like mud.",
+    "agent_response": "Are you bringing your own coffee now?"
+  },
+  {
+    "speaker": "S11",
+    "session_id": 3,
+    "user_message": "I've been teaching my daughter to throw a spiral, she's got a great arm.",
+    "agent_response": "Is she interested in joining a team?"
+  },
+  {
+    "speaker": "S11",
+    "session_id": 3,
+    "user_message": "At practice, some of the kids started calling my limp the 'coach's strut,' which made me laugh.",
+    "agent_response": "How's your knee feeling today?"
+  },
+  {
+    "speaker": "S11",
+    "session_id": 4,
+    "user_message": "Our quarterback sprained his wrist, and we're working on plan B for the upcoming match.",
+    "agent_response": "Who will be stepping in as quarterback?"
+  },
+  {
+    "speaker": "S11",
+    "session_id": 4,
+    "user_message": "The new assistant coach is helping me with drills, freeing up more time for strategy sessions.",
+    "agent_response": "Is he fitting in well with the team?"
+  },
+  {
+    "speaker": "S11",
+    "session_id": 4,
+    "user_message": "I ordered a new knee support online, hoping it will help me get through the season.",
+    "agent_response": "Has it arrived yet?"
+  },
+  {
+    "speaker": "S11",
+    "session_id": 4,
+    "user_message": "My wife signed us up for a pottery class, which should be an interesting change of pace.",
+    "agent_response": "Have you ever tried pottery before?"
+  },
+  {
+    "speaker": "S11",
+    "session_id": 4,
+    "user_message": "The team's new jerseys came in today, and the players are thrilled with the design.",
+    "agent_response": "Did you help design them?"
+  },
+  {
+    "speaker": "S11",
+    "session_id": 5,
+    "user_message": "While cleaning the garage, I found a box of my old coaching awards and photos.",
+    "agent_response": "Did you take a trip down memory lane?"
+  },
+  {
+    "speaker": "S11",
+    "session_id": 5,
+    "user_message": "The local sports shop gave us a discount on some practice equipment, which really helps our tight budget.",
+    "agent_response": "What new equipment did you get?"
+  },
+  {
+    "speaker": "S11",
+    "session_id": 5,
+    "user_message": "I keep forgetting to call the doctor for my knee, but I know I can't put it off much longer.",
+    "agent_response": "Will you remind yourself today?"
+  },
+  {
+    "speaker": "S11",
+    "session_id": 5,
+    "user_message": "I was up late re-watching the state championship game from '98; it still gives me chills.",
+    "agent_response": "Were you coaching then?"
+  },
+  {
+    "speaker": "S11",
+    "session_id": 5,
+    "user_message": "My daughter's art project was featured in the school’s annual showcase last night.",
+    "agent_response": "What did she create?"
+  },
+  {
+    "speaker": "S11",
+    "session_id": 5,
+    "user_message": "One of my players baked brownies for the team after our victory; they were a big hit.",
+    "agent_response": "Did you save any for yourself?"
+  },
+  {
+    "speaker": "S11",
+    "session_id": 5,
+    "user_message": "I tried that new knee support, but I think I need something sturdier.",
+    "agent_response": "Will you look for a different one?"
+  },
+  {
+    "speaker": "S11",
+    "session_id": 5,
+    "user_message": "My son volunteered to help me paint the porch this weekend, he says it's getting too shabby.",
+    "agent_response": "Do you have all the supplies you need?"
+  },
+  {
+    "speaker": "S11",
+    "session_id": 5,
+    "user_message": "I spent Sunday afternoon tinkering with the old car in the garage; it's still a long way from running.",
+    "agent_response": "Do you enjoy working on cars?"
+  },
+  {
+    "speaker": "S12",
+    "session_id": 1,
+    "user_message": "I just finished translating a 20-page document for a client in Melbourne. It's due by their end of day.",
+    "agent_response": "Did you manage to meet the deadline?"
+  },
+  {
+    "speaker": "S12",
+    "session_id": 1,
+    "user_message": "I'm waiting for feedback on a French translation I did for a brand in Quebec.",
+    "agent_response": "How long do they usually take to respond?"
+  },
+  {
+    "speaker": "S12",
+    "session_id": 1,
+    "user_message": "Had to juggle my meetings today because of a last-minute translation request from a client in Tokyo.",
+    "agent_response": "Were you able to fit everything in?"
+  },
+  {
+    "speaker": "S12",
+    "session_id": 1,
+    "user_message": "I prefer translating literary works over technical manuals, but they don’t pay as well.",
+    "agent_response": "Do you take on many literary projects?"
+  },
+  {
+    "speaker": "S12",
+    "session_id": 1,
+    "user_message": "I had to cancel my yoga class yesterday to finish a time-sensitive translation.",
+    "agent_response": "Will you reschedule your class?"
+  },
+  {
+    "speaker": "S12",
+    "session_id": 2,
+    "user_message": "The power went out while I was working on a translation due at 9 AM Paris time.",
+    "agent_response": "Were you able to save your work?"
+  },
+  {
+    "speaker": "S12",
+    "session_id": 2,
+    "user_message": "I prefer working late at night when it's quiet, but it makes morning meetings a struggle.",
+    "agent_response": "Have you considered adjusting your schedule?"
+  },
+  {
+    "speaker": "S12",
+    "session_id": 2,
+    "user_message": "I spoke with a potential client in Berlin who might offer ongoing projects.",
+    "agent_response": "Do you plan to take on the work?"
+  },
+  {
+    "speaker": "S12",
+    "session_id": 2,
+    "user_message": "I always make sure to have a cup of green tea before starting my translation tasks.",
+    "agent_response": "Does it help you concentrate?"
+  },
+  {
+    "speaker": "S12",
+    "session_id": 2,
+    "user_message": "I missed a call from a client in Sydney because I forgot about the time difference again.",
+    "agent_response": "Will you call them back soon?"
+  },
+  {
+    "speaker": "S12",
+    "session_id": 3,
+    "user_message": "I found a fantastic tool that helps with maintaining consistency in long documents.",
+    "agent_response": "Will you incorporate it into your workflow?"
+  },
+  {
+    "speaker": "S12",
+    "session_id": 3,
+    "user_message": "I need to renew my membership for the professional translators’ network by the end of the month.",
+    "agent_response": "Is it something you use often?"
+  },
+  {
+    "speaker": "S12",
+    "session_id": 3,
+    "user_message": "My cat kept walking across my keyboard during a video call with a client in New York.",
+    "agent_response": "Did the client mind?"
+  },
+  {
+    "speaker": "S12",
+    "session_id": 3,
+    "user_message": "I got a surprise package from a thankful client in London. It was a box of assorted teas!",
+    "agent_response": "Do you enjoy trying different teas?"
+  },
+  {
+    "speaker": "S12",
+    "session_id": 3,
+    "user_message": "I finally submitted the translation for the German marketing campaign after two rounds of revisions.",
+    "agent_response": "Are you satisfied with the final version?"
+  },
+  {
+    "speaker": "S12",
+    "session_id": 4,
+    "user_message": "I always send a draft copy for feedback before finalizing any translation project.",
+    "agent_response": "Does it often lead to changes?"
+  },
+  {
+    "speaker": "S12",
+    "session_id": 4,
+    "user_message": "I booked a weekend getaway at a cabin to unplug and refresh after my current project.",
+    "agent_response": "Are you looking forward to it?"
+  },
+  {
+    "speaker": "S12",
+    "session_id": 4,
+    "user_message": "I prefer translating early in the morning for my clients in Belgium to match their business hours.",
+    "agent_response": "Does it align with your natural rhythm?"
+  },
+  {
+    "speaker": "S12",
+    "session_id": 4,
+    "user_message": "Spent two hours last night trying to fix a formatting error in a Spanish document.",
+    "agent_response": "Did you manage to resolve it?"
+  },
+  {
+    "speaker": "S12",
+    "session_id": 4,
+    "user_message": "I received an invitation to speak at the upcoming translation conference in Edinburgh.",
+    "agent_response": "Will you accept it?"
+  },
+  {
+    "speaker": "S12",
+    "session_id": 5,
+    "user_message": "I keep a spreadsheet to track hours and rates for different clients, it helps with invoicing.",
+    "agent_response": "Does it make the process easier for you?"
+  },
+  {
+    "speaker": "S12",
+    "session_id": 5,
+    "user_message": "My favorite part of translating is learning new idiomatic expressions from different languages.",
+    "agent_response": "Do you keep a list of them?"
+  },
+  {
+    "speaker": "S12",
+    "session_id": 5,
+    "user_message": "I hate it when I receive last-minute corrections that could have been communicated earlier.",
+    "agent_response": "Do you have a process to handle such situations?"
+  },
+  {
+    "speaker": "S12",
+    "session_id": 5,
+    "user_message": "I had to postpone dinner plans with friends because a client requested an urgent translation.",
+    "agent_response": "Were they understanding?"
+  },
+  {
+    "speaker": "S12",
+    "session_id": 5,
+    "user_message": "I'm thinking of taking an online course to enhance my technical translation skills.",
+    "agent_response": "Have you found a course yet?"
+  },
+  {
+    "speaker": "S13",
+    "session_id": 1,
+    "user_message": "I installed a new phone holder for the bus so I can switch podcasts more easily during the shift.",
+    "agent_response": "Does it stay secure while driving?"
+  },
+  {
+    "speaker": "S13",
+    "session_id": 1,
+    "user_message": "My niece is starting kindergarten next week, and she's super excited about her new dinosaur backpack.",
+    "agent_response": "Did she choose it herself?"
+  },
+  {
+    "speaker": "S13",
+    "session_id": 1,
+    "user_message": "I've started listening to 'History Extra' during my route, but I sometimes miss key details when passengers ask for directions.",
+    "agent_response": "Is there an episode rewind button on your player?"
+  },
+  {
+    "speaker": "S13",
+    "session_id": 1,
+    "user_message": "My favorite coffee shop near the depot changed their blend, and now it's a bit too bitter for my taste.",
+    "agent_response": "Have you tried asking them for a lighter roast?"
+  },
+  {
+    "speaker": "S13",
+    "session_id": 1,
+    "user_message": "I finally finished 'In Our Time' episode on the Silk Road during the lunch break today.",
+    "agent_response": "Did you find the trade route history interesting?"
+  },
+  {
+    "speaker": "S13",
+    "session_id": 2,
+    "user_message": "After the early shift tomorrow, I'm planning to visit the local museum's exhibit on ancient tools.",
+    "agent_response": "Is there a particular era you're interested in?"
+  },
+  {
+    "speaker": "S13",
+    "session_id": 2,
+    "user_message": "Had to change my bus route today due to unexpected roadwork on Oak Street.",
+    "agent_response": "Were the passengers understanding?"
+  },
+  {
+    "speaker": "S13",
+    "session_id": 2,
+    "user_message": "My brother insists that I should start a podcast of my own about funny passenger stories.",
+    "agent_response": "Do you think you have enough material for it?"
+  },
+  {
+    "speaker": "S13",
+    "session_id": 2,
+    "user_message": "The family is planning a camping trip next month, and I'm in charge of finding the best hiking trails.",
+    "agent_response": "Do you have a favorite location in mind already?"
+  },
+  {
+    "speaker": "S13",
+    "session_id": 2,
+    "user_message": "I tried a new audiobook on the way to work, but I keep losing track after each chapter.",
+    "agent_response": "Would it help to listen at a slower speed?"
+  },
+  {
+    "speaker": "S13",
+    "session_id": 3,
+    "user_message": "I started a new podcast about gardening tips; it's surprising how much can fit in a small city balcony.",
+    "agent_response": "Are you planning to start a garden on your balcony?"
+  },
+  {
+    "speaker": "S13",
+    "session_id": 3,
+    "user_message": "The landlord finally fixed the leaking dishwasher this weekend after a month of delays.",
+    "agent_response": "Is everything working smoothly now?"
+  },
+  {
+    "speaker": "S13",
+    "session_id": 3,
+    "user_message": "I volunteered to drive the community center members to their event next Saturday.",
+    "agent_response": "Is it a regular event for the community?"
+  },
+  {
+    "speaker": "S13",
+    "session_id": 3,
+    "user_message": "My cousin is visiting from Spain next week, and I'm thinking of taking him to the coastal boardwalk.",
+    "agent_response": "Are there any particular spots he wants to visit?"
+  },
+  {
+    "speaker": "S13",
+    "session_id": 3,
+    "user_message": "Got stuck in traffic again on Main Street; I really need a new detour strategy.",
+    "agent_response": "Is there an app that can help find quicker routes?"
+  },
+  {
+    "speaker": "S13",
+    "session_id": 4,
+    "user_message": "My daughter borrowed my phone holder for her car, and now I'm back to fumbling with my old setup.",
+    "agent_response": "Are you planning to get another one soon?"
+  },
+  {
+    "speaker": "S13",
+    "session_id": 4,
+    "user_message": "Finished brainstorming ideas for our family summer reunion, and I think we'll go with a beach barbecue.",
+    "agent_response": "Does everyone agree with the beach theme?"
+  },
+  {
+    "speaker": "S13",
+    "session_id": 4,
+    "user_message": "Listened to 'The Economist' podcast about the future of electric buses; it's impressive how far technology has come.",
+    "agent_response": "Would your bus route be suitable for electric buses?"
+  },
+  {
+    "speaker": "S13",
+    "session_id": 4,
+    "user_message": "My favorite roadside diner has a new chef, and their omelets are now top-notch.",
+    "agent_response": "Is it becoming popular with the regulars?"
+  },
+  {
+    "speaker": "S13",
+    "session_id": 4,
+    "user_message": "I dropped my phone at the depot and now the screen has a noticeable crack.",
+    "agent_response": "Do you have a plan to get it repaired?"
+  },
+  {
+    "speaker": "S13",
+    "session_id": 5,
+    "user_message": "I need to find a good app to track podcast episodes; I keep losing my place.",
+    "agent_response": "Have you checked for apps with bookmarking features?"
+  },
+  {
+    "speaker": "S13",
+    "session_id": 5,
+    "user_message": "My daughter's school play is next Friday; she's nervous but excited to play the lead role.",
+    "agent_response": "Is she practicing her lines diligently?"
+  },
+  {
+    "speaker": "S13",
+    "session_id": 5,
+    "user_message": "A passenger today recommended a podcast on astronomy that'll be perfect for the night shift.",
+    "agent_response": "Do you plan to start it tonight?"
+  },
+  {
+    "speaker": "S13",
+    "session_id": 5,
+    "user_message": "I keep missing out on my Tuesday lunch with friends because of shift changes.",
+    "agent_response": "Any chance of adjusting your schedule?"
+  },
+  {
+    "speaker": "S13",
+    "session_id": 5,
+    "user_message": "Finally tried the pho place everyone raves about; definitely worth the hype.",
+    "agent_response": "Would you visit it again soon?"
+  },
+  {
+    "speaker": "S13",
+    "session_id": 5,
+    "user_message": "The bus I drive turned ten years old, and they're thinking of replacing it next year.",
+    "agent_response": "Are you hoping for a particular model?"
+  },
+  {
+    "speaker": "S13",
+    "session_id": 5,
+    "user_message": "Started a podcast about local history that mentions the park I often drive past.",
+    "agent_response": "Did you learn anything new about the area?"
+  },
+  {
+    "speaker": "S13",
+    "session_id": 5,
+    "user_message": "The union meeting today discussed possible changes to our routes next month.",
+    "agent_response": "Are you expecting major adjustments?"
+  },
+  {
+    "speaker": "S13",
+    "session_id": 5,
+    "user_message": "My weekly routine now includes catching up on 'TED Talks Daily' during my shift breaks.",
+    "agent_response": "Have any talks stood out to you recently?"
+  },
+  {
+    "speaker": "S14",
+    "session_id": 1,
+    "user_message": "The planning committee is meeting next Wednesday. It's been a long wait since I submitted the proposal in July.",
+    "agent_response": "Hope it goes smoothly."
+  },
+  {
+    "speaker": "S14",
+    "session_id": 1,
+    "user_message": "I sketched out a new design for the municipal park yesterday. The idea struck me while jogging there.",
+    "agent_response": "Did you incorporate new elements this time?"
+  },
+  {
+    "speaker": "S14",
+    "session_id": 1,
+    "user_message": "My oak tree saplings arrived today. Planning to plant them in the backyard over the weekend.",
+    "agent_response": "Do you have enough space for them to grow?"
+  },
+  {
+    "speaker": "S14",
+    "session_id": 1,
+    "user_message": "The software update made my drawing tablet glitch, which interrupted my work this afternoon.",
+    "agent_response": "Have you contacted support?"
+  },
+  {
+    "speaker": "S14",
+    "session_id": 1,
+    "user_message": "I'm considering adding a Zen garden area in the community center design after visiting a similar one in Vancouver.",
+    "agent_response": "Was it inspiring?"
+  },
+  {
+    "speaker": "S14",
+    "session_id": 2,
+    "user_message": "Installed a new birdbath by the patio, and it's attracting more sparrows than I'd expected.",
+    "agent_response": "Do you enjoy watching them?"
+  },
+  {
+    "speaker": "S14",
+    "session_id": 2,
+    "user_message": "A colleague at the firm recommended a book on sustainable landscape design, so I started reading it last night.",
+    "agent_response": "Is it insightful?"
+  },
+  {
+    "speaker": "S14",
+    "session_id": 2,
+    "user_message": "Had a chat with the contractor about using reclaimed wood for the new gazebo project.",
+    "agent_response": "Is it feasible within the budget?"
+  },
+  {
+    "speaker": "S14",
+    "session_id": 2,
+    "user_message": "My brother visited this morning and mentioned he's thinking of starting a small urban garden.",
+    "agent_response": "Is he looking for advice?"
+  },
+  {
+    "speaker": "S14",
+    "session_id": 2,
+    "user_message": "I started sketching ideas for the riverbank restoration after last week's meeting with the city council.",
+    "agent_response": "Are they on board?"
+  },
+  {
+    "speaker": "S14",
+    "session_id": 3,
+    "user_message": "The neighborhood association asked for my input on their planned green space expansion.",
+    "agent_response": "Will you have time to assist them?"
+  },
+  {
+    "speaker": "S14",
+    "session_id": 3,
+    "user_message": "Feeling a bit frustrated as the design software keeps crashing when I try to save larger files.",
+    "agent_response": "Have you tried updating the settings?"
+  },
+  {
+    "speaker": "S14",
+    "session_id": 3,
+    "user_message": "I promised to visit my grandmother's garden this weekend and help her prune the rose bushes.",
+    "agent_response": "Does she have many bushes?"
+  },
+  {
+    "speaker": "S14",
+    "session_id": 3,
+    "user_message": "The decision on my proposal might be delayed because the council chair is sick.",
+    "agent_response": "Does it affect your timeline?"
+  },
+  {
+    "speaker": "S14",
+    "session_id": 3,
+    "user_message": "I attended a webinar on vertical gardens and I'm intrigued by the potential for urban areas.",
+    "agent_response": "Will you explore it further?"
+  },
+  {
+    "speaker": "S14",
+    "session_id": 4,
+    "user_message": "Planning to host a small gathering in my backyard next month if the weather cooperates.",
+    "agent_response": "Have you decided on a date?"
+  },
+  {
+    "speaker": "S14",
+    "session_id": 4,
+    "user_message": "Developed a concept for a rooftop garden for a local café that could attract more patrons.",
+    "agent_response": "Have you pitched it to them?"
+  },
+  {
+    "speaker": "S14",
+    "session_id": 4,
+    "user_message": "The new shipment of native plants for the community garden just arrived and they look healthy.",
+    "agent_response": "Are you starting the planting soon?"
+  },
+  {
+    "speaker": "S14",
+    "session_id": 4,
+    "user_message": "The little library project near the park is taking off—more visitors than anticipated.",
+    "agent_response": "Are you adding more books?"
+  },
+  {
+    "speaker": "S14",
+    "session_id": 4,
+    "user_message": "Visited a botanical garden in the city yesterday and it inspired new ideas for my current project.",
+    "agent_response": "Did you take notes there?"
+  },
+  {
+    "speaker": "S14",
+    "session_id": 5,
+    "user_message": "I agreed to give a talk on sustainable landscapes at the local environmental club next month.",
+    "agent_response": "Have you started preparing your notes?"
+  },
+  {
+    "speaker": "S14",
+    "session_id": 5,
+    "user_message": "Worked late into the night refining design elements for the school playground renovation.",
+    "agent_response": "Was it worth the extra time?"
+  },
+  {
+    "speaker": "S14",
+    "session_id": 5,
+    "user_message": "The firm just switched to biodegradable mulch for all their upcoming projects and I'm thrilled.",
+    "agent_response": "Is it consistent with your values?"
+  },
+  {
+    "speaker": "S14",
+    "session_id": 5,
+    "user_message": "I finally found a supplier for the drought-resistant plants I need for the hillside project.",
+    "agent_response": "Will the delivery be soon?"
+  },
+  {
+    "speaker": "S14",
+    "session_id": 5,
+    "user_message": "The planning decision still hasn't come through, so I might visit the office to follow up.",
+    "agent_response": "Do you think it will help?"
+  },
+  {
+    "speaker": "S14",
+    "session_id": 5,
+    "user_message": "I received an invitation to a garden design competition and I'm considering participating.",
+    "agent_response": "Do you have a concept in mind?"
+  },
+  {
+    "speaker": "S14",
+    "session_id": 5,
+    "user_message": "My co-worker suggested adopting permaculture techniques for our next urban design project.",
+    "agent_response": "Are you familiar with them?"
+  },
+  {
+    "speaker": "S14",
+    "session_id": 5,
+    "user_message": "Installed new solar lights along the garden path for better illumination during evening walks.",
+    "agent_response": "Is the lighting effective?"
+  },
+  {
+    "speaker": "S14",
+    "session_id": 5,
+    "user_message": "The firm's client requested adding more seating areas in public parks for community interactions.",
+    "agent_response": "Do you have any design ideas?"
+  },
+  {
+    "speaker": "S14",
+    "session_id": 5,
+    "user_message": "I'm thinking of joining the city planning committee to have more influence on urban development.",
+    "agent_response": "Is it a big commitment?"
+  },
+  {
+    "speaker": "S15",
+    "session_id": 1,
+    "user_message": "I sorted out those expired medications yesterday; it took longer than expected.",
+    "agent_response": "Did you manage to finish everything?"
+  },
+  {
+    "speaker": "S15",
+    "session_id": 1,
+    "user_message": "Our food bank received a surplus of canned beans. Planning meals around them isn't easy.",
+    "agent_response": "Have you come up with any meal ideas?"
+  },
+  {
+    "speaker": "S15",
+    "session_id": 1,
+    "user_message": "Jen from the food bank recognized me at the pharmacy. She remembered me advising her on cold remedies last winter.",
+    "agent_response": "Was she picking up any cold remedies again?"
+  },
+  {
+    "speaker": "S15",
+    "session_id": 1,
+    "user_message": "The nippy wind along Main Street always reminds me that winter is settling in.",
+    "agent_response": "Do you have your winter coat ready?"
+  },
+  {
+    "speaker": "S15",
+    "session_id": 1,
+    "user_message": "I started a book about food security and it’s eye-opening.",
+    "agent_response": "What’s the book called?"
+  },
+  {
+    "speaker": "S15",
+    "session_id": 2,
+    "user_message": "I suggested adding more whole grains to our food bank parcels, and it was well-received.",
+    "agent_response": "Have they been incorporated yet?"
+  },
+  {
+    "speaker": "S15",
+    "session_id": 2,
+    "user_message": "Picked up a new crockpot from the thrift store for the food bank's kitchen.",
+    "agent_response": "Are you planning to cook anything specific with it?"
+  },
+  {
+    "speaker": "S15",
+    "session_id": 2,
+    "user_message": "My niece's school project on pharmacy careers makes me proud. I gave her some pointers.",
+    "agent_response": "Did she include your advice?"
+  },
+  {
+    "speaker": "S15",
+    "session_id": 2,
+    "user_message": "The pharmacy's new inventory system went live; it's intuitive, but the transition was tricky.",
+    "agent_response": "Is everyone getting used to it?"
+  },
+  {
+    "speaker": "S15",
+    "session_id": 2,
+    "user_message": "We've scheduled our Thanksgiving meal service for November 20th, and the menu planning starts next week.",
+    "agent_response": "Do you have a main dish planned yet?"
+  },
+  {
+    "speaker": "S15",
+    "session_id": 3,
+    "user_message": "Yesterday, I tried making a sweet potato curry to use the surplus we had. It turned out surprisingly well!",
+    "agent_response": "Did anyone share feedback?"
+  },
+  {
+    "speaker": "S15",
+    "session_id": 3,
+    "user_message": "The pharmacy's monthly meeting included a discussion on new analgesics, quite informative.",
+    "agent_response": "Did anything stand out to you?"
+  },
+  {
+    "speaker": "S15",
+    "session_id": 3,
+    "user_message": "A regular at the food bank invited me to her community garden. It’s inspiring to see local produce growing.",
+    "agent_response": "Did you join her there?"
+  },
+  {
+    "speaker": "S15",
+    "session_id": 3,
+    "user_message": "I learned that organizing charity events requires more coordination than I initially thought.",
+    "agent_response": "Have you found any helpful resources or advice?"
+  },
+  {
+    "speaker": "S15",
+    "session_id": 3,
+    "user_message": "The pharmacy got a new coffee machine. It's a little luxury during busy shifts.",
+    "agent_response": "Is the team enjoying the upgrade?"
+  },
+  {
+    "speaker": "S15",
+    "session_id": 4,
+    "user_message": "I volunteered to help set up the winter food drive next week. We aim to gather over 300 items.",
+    "agent_response": "Is it the first time you’re involved in a food drive?"
+  },
+  {
+    "speaker": "S15",
+    "session_id": 4,
+    "user_message": "Kevin, a regular at the food bank, offered to help clean up after the meal service, and it was greatly appreciated.",
+    "agent_response": "Have you found his support helpful before?"
+  },
+  {
+    "speaker": "S15",
+    "session_id": 4,
+    "user_message": "I decided to switch up my commute by taking the scenic route through the park. It added ten minutes but felt refreshing.",
+    "agent_response": "Will you take that route regularly now?"
+  },
+  {
+    "speaker": "S15",
+    "session_id": 4,
+    "user_message": "The pharmacy training session on patient consultation was engaging; we discussed challenging cases.",
+    "agent_response": "Did any particular case fascinate you?"
+  },
+  {
+    "speaker": "S15",
+    "session_id": 4,
+    "user_message": "Our food bank plans to start a community cooking class next month, focusing on budget-friendly meals.",
+    "agent_response": "Are you participating in the class?"
+  },
+  {
+    "speaker": "S15",
+    "session_id": 5,
+    "user_message": "The pharmacist conference I attended included sessions on digital prescriptions. It's the future for sure.",
+    "agent_response": "Do you think your pharmacy will adopt this soon?"
+  },
+  {
+    "speaker": "S15",
+    "session_id": 5,
+    "user_message": "I tried a new soup recipe that uses lentils and donated veggies. It was a hit at the food bank.",
+    "agent_response": "Will you make it again?"
+  },
+  {
+    "speaker": "S15",
+    "session_id": 5,
+    "user_message": "I received a thank-you card from a family who benefited from last month's food parcel; it warmed my heart.",
+    "agent_response": "Does such feedback motivate you?"
+  },
+  {
+    "speaker": "S15",
+    "session_id": 5,
+    "user_message": "Discussing new drug interactions with a colleague made me rethink some prescription practices.",
+    "agent_response": "Are you considering changing your approach?"
+  },
+  {
+    "speaker": "S15",
+    "session_id": 5,
+    "user_message": "After the food bank's board meeting, we agreed to prioritize fresh produce in future distributions.",
+    "agent_response": "Is this a new direction for the food bank?"
+  },
+  {
+    "speaker": "S15",
+    "session_id": 5,
+    "user_message": "My fellow pharmacist shared recipes she swears by for quick meals amidst busy schedules.",
+    "agent_response": "Did she give you any that you’d like to try?"
+  },
+  {
+    "speaker": "S15",
+    "session_id": 5,
+    "user_message": "I finally organized my pantry at home; it’s much easier to find essentials now.",
+    "agent_response": "Did you enjoy the process?"
+  },
+  {
+    "speaker": "S15",
+    "session_id": 5,
+    "user_message": "I decided to spend the afternoon baking bread with my neighbor, a satisfying way to relax.",
+    "agent_response": "Did you two bake often before?"
+  },
+  {
+    "speaker": "S16",
+    "session_id": 1,
+    "user_message": "I had to restring the acoustic for the gig yesterday because one broke during soundcheck.",
+    "agent_response": "Did it affect the performance?"
+  },
+  {
+    "speaker": "S16",
+    "session_id": 1,
+    "user_message": "The club owner in Denver insisted on using his vintage EQ, but it was completely out of tune.",
+    "agent_response": "Were you able to adjust it?"
+  },
+  {
+    "speaker": "S16",
+    "session_id": 1,
+    "user_message": "My sister just sent me a new pair of in-ear monitors, and they have incredible clarity.",
+    "agent_response": "Have you tried them out on stage yet?"
+  },
+  {
+    "speaker": "S16",
+    "session_id": 1,
+    "user_message": "We stopped at a local diner in Wichita that played 90s rock on vinyl; it was such a vibe.",
+    "agent_response": "Did you pick up any good tips on sound from their setup?"
+  },
+  {
+    "speaker": "S16",
+    "session_id": 1,
+    "user_message": "I always carry a spare XLR cable because I once had three fail in one night.",
+    "agent_response": "Has that saved the day yet?"
+  },
+  {
+    "speaker": "S16",
+    "session_id": 2,
+    "user_message": "Last night, the venue in Austin had terrible feedback issues because the monitors hadn't been soundproofed properly.",
+    "agent_response": "Were you able to fix it before the show?"
+  },
+  {
+    "speaker": "S16",
+    "session_id": 2,
+    "user_message": "I promised myself I’d take a day off in Nashville to visit the music museum.",
+    "agent_response": "Have you set a date for that?"
+  },
+  {
+    "speaker": "S16",
+    "session_id": 2,
+    "user_message": "I prefer mixing live sound over studio because the energy is unparalleled.",
+    "agent_response": "Is the unpredictability a challenge or a thrill for you?"
+  },
+  {
+    "speaker": "S16",
+    "session_id": 2,
+    "user_message": "The local band opened for us last night was surprisingly good; they really knew how to work the crowd.",
+    "agent_response": "Did you get a chance to chat with them backstage?"
+  },
+  {
+    "speaker": "S16",
+    "session_id": 2,
+    "user_message": "I’ve committed to keeping a journal for every venue we play, noting the acoustics and equipment quirks.",
+    "agent_response": "Is it helping your routine?"
+  },
+  {
+    "speaker": "S16",
+    "session_id": 3,
+    "user_message": "At the gig in Memphis, the drummer's snare mic wasn't working properly, so I had to swap it mid-song.",
+    "agent_response": "Were you able to do it seamlessly?"
+  },
+  {
+    "speaker": "S16",
+    "session_id": 3,
+    "user_message": "I've developed a routine of going for a jog after long drives to stretch out and clear my head.",
+    "agent_response": "Does it help with staying focused?"
+  },
+  {
+    "speaker": "S16",
+    "session_id": 3,
+    "user_message": "The espresso machine on the tour bus is a lifesaver for early morning soundchecks.",
+    "agent_response": "Do you have a favorite blend?"
+  },
+  {
+    "speaker": "S16",
+    "session_id": 3,
+    "user_message": "The band's lead singer in Oklahoma asked me to explain the difference between reverb and delay.",
+    "agent_response": "Was he surprised by the explanation?"
+  },
+  {
+    "speaker": "S16",
+    "session_id": 3,
+    "user_message": "Despite the long hours, the feeling of satisfaction after a gig makes it all worthwhile.",
+    "agent_response": "Is that what keeps you motivated?"
+  },
+  {
+    "speaker": "S16",
+    "session_id": 4,
+    "user_message": "One of the venue managers complimented me on the crispness of the live mix last night.",
+    "agent_response": "Did you try anything different with the setup?"
+  },
+  {
+    "speaker": "S16",
+    "session_id": 4,
+    "user_message": "After the show, I enjoy sharing playlists with other sound engineers to discover new tracks and techniques.",
+    "agent_response": "Found anything particularly inspiring recently?"
+  },
+  {
+    "speaker": "S16",
+    "session_id": 4,
+    "user_message": "I accidentally left my favorite set of adapters at a venue last week; luckily, they mailed them back to me.",
+    "agent_response": "Did you have a backup in the meantime?"
+  },
+  {
+    "speaker": "S16",
+    "session_id": 4,
+    "user_message": "Using gaffer tape to secure cables has saved us from so many potential accidents on stage.",
+    "agent_response": "Do you always carry plenty of it?"
+  },
+  {
+    "speaker": "S16",
+    "session_id": 4,
+    "user_message": "The tour manager and I have a weekly tradition of trying out the best burger spots in every city we visit.",
+    "agent_response": "Have you found any standout burgers?"
+  },
+  {
+    "speaker": "S16",
+    "session_id": 5,
+    "user_message": "Our next show is an outdoor event, so I’m planning for potential weather issues with the equipment.",
+    "agent_response": "Do you have a backup plan in place?"
+  },
+  {
+    "speaker": "S16",
+    "session_id": 5,
+    "user_message": "I’ve made a habit of downloading venue floor plans before arrival to strategize setup efficiently.",
+    "agent_response": "Has it made a noticeable difference?"
+  },
+  {
+    "speaker": "S16",
+    "session_id": 5,
+    "user_message": "Tonight’s show in New Orleans has an extended soundcheck since we’re testing a new digital mixer.",
+    "agent_response": "Are you excited to see how it performs?"
+  },
+  {
+    "speaker": "S16",
+    "session_id": 5,
+    "user_message": "The guitarist broke a string mid-set last night, proving why I always pack extra strings.",
+    "agent_response": "Did it take long to swap?"
+  },
+  {
+    "speaker": "S16",
+    "session_id": 5,
+    "user_message": "I’ve started experimenting with using more ambient miking techniques to give a fuller sound live.",
+    "agent_response": "Have you noticed a big difference in quality?"
+  },
+  {
+    "speaker": "S16",
+    "session_id": 5,
+    "user_message": "My collection of venue posters is growing; I frame one from every memorable gig.",
+    "agent_response": "Do you have a favorite so far?"
+  },
+  {
+    "speaker": "S16",
+    "session_id": 5,
+    "user_message": "The bass player sprained his wrist, so I’ve been adjusting levels to accommodate a slightly different playing style.",
+    "agent_response": "Is it affecting the band's sound much?"
+  },
+  {
+    "speaker": "S16",
+    "session_id": 5,
+    "user_message": "I helped an up-and-coming sound engineer troubleshoot a compressor issue during our last tour stop.",
+    "agent_response": "Were they appreciative of your help?"
+  },
+  {
+    "speaker": "S16",
+    "session_id": 5,
+    "user_message": "Whenever I tour, I make it a point to visit local record stores to expand my vinyl collection.",
+    "agent_response": "Picked up anything interesting recently?"
+  }
+]

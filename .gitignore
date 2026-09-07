@@ -1,0 +1,32 @@
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# IDE files
+.idea/
+.vscode/
+
+# Environment variables
+.env
+
+# macOS
+.DS_Store
+
+# Local/debug files
+backend-testing.txt
+chat_logs.csv
+scratch*.py
+
+# Local Chroma databases
+chroma_store/
+experiments/chroma_store/
+benchmark/locomo/chroma_db/
+
+# Generated experiment-local output
+experiments/results/
