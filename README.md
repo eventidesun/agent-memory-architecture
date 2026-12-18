@@ -1,156 +1,141 @@
-# Agent Memory Architecture
+# Agent Memory Attribution
 
-Research code for evaluating different memory retrieval strategies for long-term conversational agents.
+Research code for studying **why** a long-term conversational memory system retrieves the memory it does, using an ACT-R-inspired retrieval model as a worked case.
 
-## Research Background and Affiliation
+Most memory evaluations report whether retrieval succeeded. This project asks a different question: when a system combines several signals (similarity, recency, repetition, emotional salience, speaker identity), which of them are responsible for the result, and can a benchmark category tell us?
 
-This repository contains research completed by **Vaishnavi Gudimella** during the **2026 Undergraduate Summer Research Internship (USRI)** at **Western University**.
+> **Status: version 1 is frozen; version 2 is in progress.**
+> Version 1 (this repository's original results) compares five retrieval conditions and ablates the activation model. Version 2 adds a matched dense + speaker-cue baseline, multi-seed runs, factorial manipulation of recency, repetition and salience, and independent annotation of gold labels. Version 2 items are listed under [Planned work](#planned-work) and are **not** implemented yet.
 
-The project was conducted under the supervision of **Dr. Umair Rehman**.
+## Research background
 
-The project compares five memory conditions ranging from no memory to an ACT-R-inspired activation model. The main goal is to study when simple semantic retrieval is sufficient, when structured retrieval fails, and whether additional signals such as repetition, recency, salience, and speaker identity help recover the correct conversational memory.
-
-The repository contains the benchmark corpus, retrieval implementations, experiment runners, statistical analysis, figures, frozen predictions, and intermediate research decisions used during the project.
-
----
-
-## Overview
-
-Long-running conversational agents may accumulate many memories across different sessions and users. A retrieval system therefore has to decide which memories should become available again when a new message arrives.
-
-Dense semantic retrieval is a common solution, but semantic similarity alone does not represent several properties that may matter for conversational memory:
-
-- how recently something was encountered
-- how often it has been encountered
-- whether it was emotionally salient
-- which person it belongs to
-- whether it remains accessible over time
-
-This project compares several retrieval architectures under the same benchmark.
+Research completed by **Vaishnavi Gudimella** during the 2026 Undergraduate Summer Research Internship (USRI) at Western University, under the supervision of **Dr. Umair Rehman** (Human-Centred Computing Group).
 
 ---
 
-## Retrieval Conditions
+## Summary of version 1 findings
 
-### Condition A — Stateless
+All numbers are Recall@3 on the 64-probe primary benchmark, single frozen noise seed. See the paper for statistics and caveats.
 
-No previous memories are retrieved.
+| Finding | Result |
+|---|---|
+| Dense retrieval (C) and activation retrieval (E) tie overall | 54.7% each |
+| They differ by probe category | C leads on lexical alignment (91.7% vs 75.0%); E leads on repetition (83.3% vs 50.0%) |
+| Spreading activation drives E | Removing it: 54.7% to 10.9% |
+| The speaker cue helps, mostly on person-conditioning probes | Removing it: 54.7% to 43.8% (p = 0.016) |
+| Decay and salience modulation have no measurable effect on Recall@3 | Both ablations: 54.7% (unchanged) |
+| E's repetition advantage survives removing reinforcement | 83.3% in this category either way |
+| Hard type filtering (D) fails when write-time and query-time types disagree | 57.8% total-miss rate |
 
-This provides the lower-memory baseline.
+The main methodological point is the repetition result: a category-level gain appeared, but the mechanism the category was designed to test was not responsible for it.
 
-### Condition B — Full History
+---
 
-The entire memory store is returned.
+## Retrieval conditions
 
-This provides complete memory availability but becomes increasingly expensive as the store grows.
+| Condition | Description |
+|---|---|
+| A: Stateless | No memories retrieved |
+| B: Full history | The whole store is returned |
+| C: Dense | Vector similarity through ChromaDB |
+| D: Typed | An LLM infers the query type; dense retrieval runs only over memories of that type |
+| E: Activation | ACT-R-inspired activation score |
 
-### Condition C — Dense Retrieval
+### Condition D
 
-Memories are ranked using vector similarity through ChromaDB.
+Memory types: `fact`, `preference`, `promise`, `conflict`, `emotional_state`, `relationship_update`, `narrative_event`. Filtering is hard, with no fallback, so a mismatch between write-time and query-time classification removes the correct memory from the candidate set.
 
-This is the primary semantic-retrieval baseline.
-
-### Condition D — Typed Retrieval
-
-An LLM first infers the type of the current query. Dense retrieval is then performed only over memories with the inferred type.
-
-The memory types are:
-
-- `fact`
-- `preference`
-- `promise`
-- `conflict`
-- `emotional_state`
-- `relationship_update`
-- `narrative_event`
-
-Because this condition uses hard categorical filtering, a mismatch between write-time and query-time type classification can remove the correct memory from the candidate set entirely.
-
-### Condition E — Activation Retrieval
-
-Condition E uses an ACT-R-inspired activation score:
+### Condition E
 
 ```text
 A_i = B_i + S_i + noise
 ```
 
-where:
+- `B_i`: base-level activation from presentation history (frequency, recency, salience-modulated decay)
+- `S_i`: spreading activation from the current utterance and the current speaker
+- `noise`: logistic-style retrieval noise (`NOISE_SIGMA` below)
+- memories below the retrieval threshold `TAU` are inaccessible for that retrieval
 
-- `B_i` is base-level activation from presentation history
-- `S_i` is spreading activation from the current utterance and speaker cue
-- `noise` adds retrieval variability
+Condition E is ACT-R-inspired, not a full ACT-R implementation. The salience-modulated decay is an implementation choice of this project, not an equation from the psychology literature. `MAPPING_DECISIONS.md` records which parts are direct ACT-R forms, which are approximations, and which are extensions.
 
-Memories can also fall below a retrieval threshold and become inaccessible for that retrieval.
+Default parameters (`activation/params.py`):
 
-Condition E therefore uses:
+```text
+D_BASE = 0.5
+NOISE_SIGMA = 1.2
+W_TOTAL = 11.0
+W = {"utterance": 8.3877, "speaker": 2.6123}
+TAU = 1.817
+MIN_ELAPSED = 0.1
+LAMBDA = 0.5
+```
 
-- presentation frequency
-- presentation recency
-- salience-modulated decay
-- semantic similarity
-- speaker identity
-- activation noise
-- a retrieval threshold
-
-The implementation is inspired by ACT-R rather than intended as a complete reimplementation of ACT-R.
+The cue weights and threshold were derived before benchmark evaluation, not tuned on probe performance. The derivation rules are in `MAPPING_DECISIONS.md`.
 
 ---
 
-## Repository Structure
+## Benchmark
+
+### Primary corpus
+
+- 49 conversational memories, 3 participants, 5 sessions, 64 probes
+- Constructed for this study
+- Probe categories: lexical alignment, paraphrase, person conditioning, recency, repetition, emotional salience
+
+Some of these properties cannot be separated in coherent multi-session dialogue. Cases where they co-occur are documented in `MAPPING_DECISIONS.md`, and they are the motivation for the planned factorial work.
+
+### Synthetic corpus
+
+`benchmark/corpus_synthetic.json` enlarges the store for the scaling experiment while keeping the original probes and gold memories fixed. Store size and speaker count grow together, so the scaling result confounds the two.
+
+### Probes
+
+`benchmark/probes.json` holds the queries, gold memories, distractors, participant information and prediction metadata.
+
+### LoCoMo transfer
+
+`benchmark/locomo/` holds an attempt to apply the same probe-construction method to LoCoMo. Few candidate probes passed screening, which is reported as a finding about the method's transfer, not as a retrieval result.
+
+---
+
+## Memory representation
+
+Exchanges are stored in ChromaDB as:
+
+```text
+Participant: ...
+Lumen: ...
+```
+
+(`Lumen` is the agent in the stored conversations.) Each memory carries metadata:
+
+```text
+speaker, session_id, timestamp, type, salience, importance, presentation_log
+```
+
+`presentation_log` records when a memory was presented and feeds base-level activation in Condition E. The seven memory types are defined in `schema.py`.
+
+## Labelling
+
+Type, salience and importance are assigned by an LLM through OpenRouter (`openai/gpt-4o`, temperature `0.0`). The labelling pipeline is kept separate from the benchmark and retrieval code, and `tests/test_label_blindness.py` checks that it does not import or reference the benchmark. Repeat-labelling agreement is in `results/LABEL_CONSISTENCY.md`.
+
+These labels, and the gold memories for each probe, were produced within the project. They have not yet been validated by independent annotators (see [Planned work](#planned-work)).
+
+---
+
+## Repository structure
 
 ```text
 .
-├── activation/
-│   ├── base_level.py
-│   ├── derive_weights.py
-│   ├── params.py
-│   └── spreading.py
-├── analysis/
-│   ├── figures.py
-│   ├── metrics.py
-│   ├── report_ablations.py
-│   ├── report_level1.py
-│   ├── report_scaling.py
-│   ├── report_sensitivity.py
-│   └── stats.py
-├── benchmark/
-│   ├── corpus_primary.json
-│   ├── corpus_synthetic.json
-│   ├── probes.json
-│   └── locomo/
-├── experiments/
-│   ├── decompose_activation.py
-│   ├── derive_tau.py
-│   ├── generate_synthetic.py
-│   ├── measure_homogeneity.py
-│   ├── records.py
-│   ├── run_ablations.py
-│   ├── run_embedder_robustness.py
-│   ├── run_label_consistency.py
-│   ├── run_level1.py
-│   ├── run_scaling.py
-│   └── run_sensitivity.py
-├── retrievers/
-│   ├── activation.py
-│   ├── base.py
-│   ├── dense.py
-│   ├── full_history.py
-│   ├── stateless.py
-│   └── typed.py
-├── results/
-│   ├── raw/
-│   ├── figures/
-│   ├── EMBEDDER_ROBUSTNESS.md
-│   ├── LABEL_CONSISTENCY.md
-│   └── LEVEL1_LEVEL.md
-├── tests/
-│   ├── test_c_frozen.py
-│   └── test_label_blindness.py
-├── labelling.py
-├── load_corpus.py
-├── memory.py
-├── run_labelling.py
-├── schema.py
+├── activation/        base_level.py, derive_weights.py, params.py, spreading.py
+├── analysis/          figures.py, metrics.py, stats.py, report_*.py
+├── benchmark/         corpus_primary.json, corpus_synthetic.json, probes.json, locomo/
+├── experiments/       run_*.py, decompose_activation.py, derive_tau.py,
+│                      generate_synthetic.py, measure_homogeneity.py, records.py
+├── retrievers/        activation.py, dense.py, typed.py, full_history.py, stateless.py, base.py
+├── results/           raw/, figures/, *.md result notes
+├── tests/             test_c_frozen.py, test_label_blindness.py
+├── labelling.py, load_corpus.py, memory.py, run_labelling.py, schema.py
 ├── MAPPING_DECISIONS.md
 ├── PREDICTIONS.md
 ├── test_results.csv
@@ -159,177 +144,24 @@ The implementation is inspired by ACT-R rather than intended as a complete reimp
 
 ---
 
-## Benchmark
+## Setup
 
-### Primary Corpus
-
-The primary benchmark contains:
-
-- 49 conversational memories
-- 3 participants
-- 5 sessions
-- 64 retrieval probes
-
-The corpus was constructed specifically for this study.
-
-The benchmark includes probes targeting:
-
-- lexical match
-- paraphrase
-- person conditioning
-- recency
-- repetition
-- emotional salience
-
-Some of these properties cannot be perfectly isolated in coherent multi-session dialogue. These cases are documented in `MAPPING_DECISIONS.md`.
-
-### Synthetic Corpus
-
-`benchmark/corpus_synthetic.json` is used by the scaling experiment to increase the size of the shared memory store while leaving the original benchmark probes and gold memories fixed.
-
-### Probe Set
-
-`benchmark/probes.json` contains the benchmark queries, gold memories, distractors, participant information, and prediction metadata used by the main experiments.
-
----
-
-## Memory Representation
-
-Conversation exchanges are stored in ChromaDB in the form:
-
-```text
-Participant: ...
-Lumen: ...
-```
-
-Each memory also stores metadata including:
-
-```text
-speaker
-session_id
-timestamp
-type
-salience
-importance
-presentation_log
-```
-
-The seven memory types are defined in `schema.py`.
-
-`presentation_log` records when a memory was presented and is used by Condition E when calculating base-level activation.
-
----
-
-## Labelling
-
-Memory metadata is assigned using an LLM through OpenRouter.
-
-The labelling pass predicts:
-
-- memory type
-- salience
-- importance
-
-The configured model is:
-
-```text
-openai/gpt-4o
-```
-
-with temperature:
-
-```text
-0.0
-```
-
-The labelling pipeline is kept separate from the benchmark and retrieval code. `tests/test_label_blindness.py` checks that the labelling pipeline does not reach the benchmark through repository-local imports or benchmark file references.
-
-Repeated labelling consistency is documented in:
-
-```text
-results/LABEL_CONSISTENCY.md
-```
-
----
-
-## Condition E Parameters
-
-The default Condition E parameters are stored in:
-
-```text
-activation/params.py
-```
-
-Current values are:
-
-```text
-D_BASE = 0.5
-NOISE_SIGMA = 1.2
-W_TOTAL = 11.0
-
-W = {
-    "utterance": 8.3877,
-    "speaker": 2.6123
-}
-
-TAU = 1.817
-MIN_ELAPSED = 0.1
-LAMBDA = 0.5
-```
-
-The cue weights and retrieval threshold were derived before benchmark evaluation rather than selected from probe performance.
-
-The derivation rules are documented in:
-
-```text
-MAPPING_DECISIONS.md
-```
-
----
-
-## Installation
-
-Python 3.10 was used for the project.
-
-Create a virtual environment:
+Python 3.10 was used.
 
 ```bash
 python3 -m venv .venv
-```
-
-Activate it:
-
-```bash
 source .venv/bin/activate
-```
-
-Install dependencies:
-
-```bash
 python -m pip install -r requirements.txt
-```
-
-Verify the environment:
-
-```bash
 python -m pip check
 ```
 
----
-
-## Environment Variables
-
-API-dependent experiments require an OpenRouter API key.
-
-Create a `.env` file in the repository root:
+API-dependent steps (labelling, Condition D query-time type inference) need an OpenRouter key in a `.env` file at the repository root. Do not commit it.
 
 ```text
 OPENROUTER_API_KEY=your_key_here
 ```
 
-Do not commit `.env`.
-
-You can verify that the key loads without printing it:
+Check that it loads without printing it:
 
 ```bash
 python -c "from dotenv import load_dotenv; import os; load_dotenv(); print(bool(os.getenv('OPENROUTER_API_KEY')))"
@@ -337,301 +169,50 @@ python -c "from dotenv import load_dotenv; import os; load_dotenv(); print(bool(
 
 ---
 
-## Reproducing the Analysis
+## Reproducing the analysis
 
-The saved experiment outputs are stored in:
-
-```text
-results/raw/
-```
-
-The analysis scripts read these saved records and do not require the retrieval experiments to be rerun.
-
-### Level 1
+Saved outputs are in `results/raw/`. The analysis scripts read them and do not rerun retrieval.
 
 ```bash
-python analysis/report_level1.py
+python analysis/report_level1.py        # five-condition comparison
+python analysis/report_ablations.py     # component ablations of Condition E
+python analysis/report_sensitivity.py   # parameter sensitivity
+python analysis/report_scaling.py       # store-size scaling
+python analysis/stats.py                # paired statistical comparisons
+python analysis/figures.py              # figures to results/figures/ (PDF and PNG)
 ```
 
-### Ablations
+## Running the experiments
 
 ```bash
-python analysis/report_ablations.py
-```
-
-### Sensitivity
-
-```bash
-python analysis/report_sensitivity.py
-```
-
-### Scaling
-
-```bash
-python analysis/report_scaling.py
-```
-
-### Statistical Comparisons
-
-```bash
-python analysis/stats.py
-```
-
-### Figures
-
-```bash
-python analysis/figures.py
-```
-
-Figures are written to:
-
-```text
-results/figures/
-```
-
-as both PDF and PNG files.
-
----
-
-## Running the Experiments
-
-Some experiment stages require OpenRouter access.
-
-### Load the Primary Corpus
-
-```bash
-python load_corpus.py
-```
-
-This rebuilds the Chroma collection and, by default, runs the labelling pass.
-
-Because rebuilding the collection can overwrite stored metadata, this should not be run against a frozen experimental store unless the intent is to reconstruct it.
-
-### Main Benchmark
-
-```bash
-python experiments/run_level1.py
-```
-
-This evaluates all five retrieval conditions across the primary probe set.
-
-Raw output is written to:
-
-```text
-results/raw/level1.jsonl
-```
-
-### Ablations
-
-```bash
-python experiments/run_ablations.py
-```
-
-This removes individual components from Condition E to test how much each component contributes to retrieval performance.
-
-### Sensitivity Analysis
-
-```bash
-python experiments/run_sensitivity.py
-```
-
-The sensitivity analysis varies:
-
-- `lambda`
-- `noise_sigma`
-- `d_base`
-- `w_total`
-- `tau`
-
-### Scaling
-
-```bash
-python experiments/run_scaling.py
-```
-
-The memory store is evaluated at:
-
-```text
-49
-100
-200
-350
-515
-```
-
-memories.
-
-The scaling experiment records both retrieval performance and operational measurements such as:
-
-- retrieval latency
-- approximate prompt size
-- approximate token count
-- estimated prompt cost
-
-### Embedder Robustness
-
-```bash
+python load_corpus.py                       # rebuilds the Chroma store; runs labelling by default
+python experiments/run_level1.py            # all five conditions on the primary probes
+python experiments/run_ablations.py         # remove one Condition E component at a time
+python experiments/run_sensitivity.py       # lambda, noise_sigma, d_base, w_total, tau
+python experiments/run_scaling.py           # store sizes 49, 100, 200, 350, 515
 python experiments/run_embedder_robustness.py
-```
-
-This checks whether the dense-retrieval diagnostic result depends on the embedding model or distance metric.
-
-Results are documented in:
-
-```text
-results/EMBEDDER_ROBUSTNESS.md
-```
-
-### Label Consistency
-
-```bash
 python experiments/run_label_consistency.py
 ```
 
-This repeats the metadata-labelling process across independent API calls.
+`load_corpus.py` can overwrite stored metadata. Do not run it against a frozen store unless you intend to rebuild it.
 
-Results are documented in:
-
-```text
-results/LABEL_CONSISTENCY.md
-```
-
----
+Raw records are JSONL files under `results/raw/` with probe ID, condition, gold memory and rank, ranked memory IDs, scores, distractor-at-1, seed, parameters and Git commit. Some experiments add inferred type, store size, speaker count, latency, prompt size and estimated cost.
 
 ## Tests
 
-### Frozen Dense-Retrieval Test
-
 ```bash
-python tests/test_c_frozen.py
-```
-
-This compares Condition C against the saved diagnostic results in:
-
-```text
-test_results.csv
-```
-
-The purpose is to catch changes to the frozen dense-retrieval behaviour.
-
-### Labelling Blindness Test
-
-```bash
-python tests/test_label_blindness.py
-```
-
-This checks the repository-local import graph of the labelling pipeline and verifies that it does not reference the benchmark.
-
----
-
-## Experimental Records
-
-Experiment runners write JSONL files under:
-
-```text
-results/raw/
-```
-
-Records contain fields such as:
-
-```text
-probe ID
-condition
-gold memory
-gold rank
-ranked memory IDs
-scores
-distractor-at-1
-seed
-experiment parameters
-Git commit
-```
-
-Some experiments add fields such as:
-
-```text
-inferred type
-store size
-speaker count
-retrieval latency
-prompt size
-estimated cost
-```
-
-The analysis scripts read these records rather than rerunning retrieval.
-
----
-
-## Frozen Predictions and Research Decisions
-
-### PREDICTIONS.md
-
-`PREDICTIONS.md` contains predictions made before the relevant experiments were run, including:
-
-- expected behaviour of Conditions A–E
-- embedder robustness predictions
-- scaling predictions
-- falsification criteria
-
-### MAPPING_DECISIONS.md
-
-`MAPPING_DECISIONS.md` documents methodological decisions including:
-
-- experimental time unit
-- presentation-history rules
-- speaker conditioning
-- cue-weight derivation
-- threshold derivation
-- probe construction
-- cases where benchmark properties could not be cleanly isolated
-
-These files are retained as part of the experimental record.
-
----
-
-## Result Notes
-
-Short notes accompanying the saved outputs are stored in `results/`.
-
-### LEVEL1_LEVEL.md
-
-Notes from the first complete benchmark run.
-
-### LABEL_CONSISTENCY.md
-
-Agreement results for repeated LLM metadata labelling.
-
-### EMBEDDER_ROBUSTNESS.md
-
-Comparison of the dense-retrieval diagnostic result across embedding models and distance metrics.
-
----
-
-## Reproducibility
-
-Some parts of the project are deterministic given the same stored data and software environment, while API-dependent components can vary across runs.
-
-Sources of variation include:
-
-- LLM metadata labelling
-- Condition D query-time type inference
-- external model or API changes
-- embedding-library versions
-- ChromaDB version differences
-
-Condition E uses a fixed random seed in the benchmark experiments so activation noise is reproducible within the same environment.
-
-Dependency versions are pinned in:
-
-```text
-requirements.txt
+python tests/test_c_frozen.py          # Condition C against saved diagnostics in test_results.csv
+python tests/test_label_blindness.py   # labelling pipeline does not reference the benchmark
 ```
 
 ---
 
-## Files to Preserve
+## Frozen predictions and decisions
 
-The following files are part of the frozen experimental record and should not be casually overwritten:
+- `PREDICTIONS.md`: predictions committed before the relevant experiments ran (expected behavior of A to E, embedder robustness, scaling, falsification criteria). The paper reports where they were wrong.
+- `MAPPING_DECISIONS.md`: time unit, presentation-history rules, speaker conditioning, cue-weight and threshold derivation, probe construction, and cases where factors could not be isolated.
+
+Do not casually overwrite these frozen files:
 
 ```text
 benchmark/probes.json
@@ -642,37 +223,51 @@ results/raw/
 results/LABEL_CONSISTENCY.md
 results/EMBEDDER_ROBUSTNESS.md
 results/LEVEL1_LEVEL.md
-```
-
-The existing Chroma store may also contain labels used by the original runs:
-
-```text
 chroma_store/
 ```
 
-Rebuilding collections or rerunning labelling can change this state.
+Rebuilding the Chroma store or rerunning labelling can change labels and therefore results.
 
 ---
 
-## Limitations
+## Reproducibility
 
-This is a controlled retrieval benchmark rather than a complete deployed conversational memory system.
+Deterministic given the same stored data and environment, except for:
 
-Important limitations include:
+- LLM metadata labelling
+- Condition D query-time type inference
+- external model or API changes
+- embedding-library and ChromaDB versions
 
-- the primary corpus is small
-- some benchmark properties co-occur rather than being perfectly isolated
-- the memory taxonomy contains ambiguous boundaries
-- LLM-generated metadata is not perfectly deterministic
-- Condition E is ACT-R-inspired rather than a full cognitive-model implementation
-- scaling results apply only to the evaluated range
-
-The goal is to compare retrieval components under controlled conditions rather than claim a universally optimal memory architecture.
+Condition E uses **one fixed noise seed** in all version 1 experiments. Retrieval noise (`NOISE_SIGMA = 1.2`) is as large as the cue terms, so single-run results, especially the repetition gain and the scaling trend, should be read as one draw, not as expected values. Dependency versions are pinned in `requirements.txt`.
 
 ---
 
-## Research Status
+## Limitations of version 1
 
-The repository contains the original experiment outputs and supporting analysis used for the research project.
+- Small, synthetic primary corpus (49 memories; 5 to 12 probes per category), so most category differences are not statistically significant.
+- Single noise seed. No confidence intervals over noise.
+- Condition C uses L2 distance and Condition E uses cosine similarity, so C vs E differences may partly reflect the metric.
+- No dense + speaker-cue baseline, so the contribution of the ACT-R machinery beyond similarity plus a contextual cue is not established.
+- Recency, repetition, salience and speaker identity co-occur in the probes; the decay and salience null results may reflect benchmark insensitivity, not inert mechanisms.
+- The "reinforcement" ablation strips stored presentation history. Online reinforcement during evaluation is disabled in all conditions. How reinforcement histories were constructed affects how the repetition result should be read (see `MAPPING_DECISIONS.md`).
+- Gold memories and salience labels were produced within the project and not independently validated.
+- Condition D uses hard filtering with no fallback, which is a deliberately weak comparison.
+- The scaling experiment grows memory count and speaker count together, and its range is limited to 49 to 515 memories.
+- This evaluates retrieval only, not generated responses or user experience.
 
-Changes that affect retrieval rankings, metadata generation, parameter values, randomization, or benchmark construction can change the experimental results and should be treated separately from cosmetic refactoring.
+## Planned work
+
+Version 2 will address the limitations above. None of this is implemented in the current repository.
+
+1. **Matched baseline:** dense retrieval plus a speaker bonus, with the same embedder and the same metric as Condition E.
+2. **Multiple seeds:** repeat Condition E over many noise seeds and report means with confidence intervals; rerun scaling with fixed per-memory noise.
+3. **Factorial manipulation:** build probes or presentation histories that vary recency, repetition and salience independently.
+4. **Independent annotation:** two annotators on a subset of gold labels and salience ratings, with agreement statistics, and headline metrics rerun on validated gold only.
+5. **Clarify the reinforcement ablation** and document exactly what was removed.
+
+Version 2 results will be added alongside version 1, not over it.
+
+## Versioning
+
+Treat any change to retrieval rankings, metadata generation, parameters, randomization or benchmark construction as a change to the results, not as refactoring. Keep version 1 outputs intact (for example, tag the current commit `v1-usri`) and write version 2 outputs to new paths.
