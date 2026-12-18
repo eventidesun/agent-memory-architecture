@@ -270,4 +270,4 @@ Version 2 results will be added alongside version 1, not over it.
 
 ## Versioning
 
-Treat any change to retrieval rankings, metadata generation, parameters, randomization or benchmark construction as a change to the results, not as refactoring. Keep version 1 outputs intact (for example, tag the current commit `v1-usri`) and write version 2 outputs to new paths.
+Treat any change to retrieval rankings, metadata generation, parameters, randomization or benchmark construction as a change to the results, not as refactoring. Keep version 1 outputs intact (for example, tag the current commit `v1-original-results`) and write version 2 outputs to new paths.
