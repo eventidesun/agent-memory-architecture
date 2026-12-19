@@ -9,7 +9,7 @@ Most memory evaluations report whether retrieval succeeded. This project asks a 
 
 ## Research background
 
-Research completed by **Vaishnavi Gudimella** during the 2026 Undergraduate Summer Research Internship (USRI) at Western University, under the supervision of **Dr. Umair Rehman** (Human-Centred Computing Group).
+Research completed by **Vaishnavi Gudimella** during the 2026 Undergraduate Summer Research Internship (USRI) at Western University, under the supervision of **Dr. Umair Rehman**.
 
 ---
 
@@ -53,7 +53,7 @@ A_i = B_i + S_i + noise
 
 - `B_i`: base-level activation from presentation history (frequency, recency, salience-modulated decay)
 - `S_i`: spreading activation from the current utterance and the current speaker
-- `noise`: logistic-style retrieval noise (`NOISE_SIGMA` below)
+- `noise`: Gaussian retrieval noise with standard deviation `NOISE_SIGMA` (below)
 - memories below the retrieval threshold `TAU` are inaccessible for that retrieval
 
 Condition E is ACT-R-inspired, not a full ACT-R implementation. The salience-modulated decay is an implementation choice of this project, not an equation from the psychology literature. `MAPPING_DECISIONS.md` records which parts are direct ACT-R forms, which are approximations, and which are extensions.
@@ -94,7 +94,27 @@ Some of these properties cannot be separated in coherent multi-session dialogue.
 
 ### LoCoMo transfer
 
-`benchmark/locomo/` holds an attempt to apply the same probe-construction method to LoCoMo. Few candidate probes passed screening, which is reported as a finding about the method's transfer, not as a retrieval result.
+`benchmark/locomo/` holds an attempt to apply the same probe-construction method to LoCoMo conversation conv-44. Few candidate probes passed screening, which is reported as a finding about the method's transfer, not as a retrieval result. This material comes from an external dataset with its own license; see [Data sources](#data-sources).
+
+---
+
+## Data sources
+
+`benchmark/locomo/` contains material derived from the LoCoMo dataset
+(Maharana et al., 2024; https://github.com/snap-research/locomo;
+arXiv:2402.17753), which is licensed under
+[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
+(non-commercial use only). We use conversation conv-44 only. We
+reformatted it into our memory structure and wrote our own probe
+candidates and review notes. Those files are modified and remain under
+CC BY-NC 4.0. All other files in this repository are our own work and
+are covered by this repository's own license.
+
+Citation:
+
+> Maharana, A., Lee, D.-H., Tulyakov, S., Bansal, M., Barbieri, F., and Fang, Y.
+> "Evaluating Very Long-Term Conversational Memory of LLM Agents."
+> arXiv:2402.17753, 2024 (ACL 2024).
 
 ---
 
@@ -185,11 +205,11 @@ python analysis/figures.py              # figures to results/figures/ (PDF and P
 ## Running the experiments
 
 ```bash
-python load_corpus.py                       # rebuilds the Chroma store; runs labelling by default
-python experiments/run_level1.py            # all five conditions on the primary probes
-python experiments/run_ablations.py         # remove one Condition E component at a time
-python experiments/run_sensitivity.py       # lambda, noise_sigma, d_base, w_total, tau
-python experiments/run_scaling.py           # store sizes 49, 100, 200, 350, 515
+python load_corpus.py                           # rebuilds the Chroma store; runs labelling by default
+python experiments/run_level1.py                # all five conditions on the primary probes
+python experiments/run_ablations.py             # remove one Condition E component at a time
+python experiments/run_sensitivity.py           # lambda, noise_sigma, d_base, w_total, tau
+python experiments/run_scaling.py               # store sizes 49, 100, 200, 350, 515
 python experiments/run_embedder_robustness.py
 python experiments/run_label_consistency.py
 ```
@@ -212,7 +232,7 @@ python tests/test_label_blindness.py   # labelling pipeline does not reference t
 - `PREDICTIONS.md`: predictions committed before the relevant experiments ran (expected behavior of A to E, embedder robustness, scaling, falsification criteria). The paper reports where they were wrong.
 - `MAPPING_DECISIONS.md`: time unit, presentation-history rules, speaker conditioning, cue-weight and threshold derivation, probe construction, and cases where factors could not be isolated.
 
-Do not casually overwrite these frozen files:
+The following files are the version 1 experimental record and are kept unchanged. Changes to them would invalidate the reported results; add new outputs under new paths instead.
 
 ```text
 benchmark/probes.json
@@ -223,7 +243,6 @@ results/raw/
 results/LABEL_CONSISTENCY.md
 results/EMBEDDER_ROBUSTNESS.md
 results/LEVEL1_LEVEL.md
-chroma_store/
 ```
 
 Rebuilding the Chroma store or rerunning labelling can change labels and therefore results.
@@ -266,7 +285,7 @@ Version 2 will address the limitations above. None of this is implemented in the
 4. **Independent annotation:** two annotators on a subset of gold labels and salience ratings, with agreement statistics, and headline metrics rerun on validated gold only.
 5. **Clarify the reinforcement ablation** and document exactly what was removed.
 
-Version 2 results will be added alongside version 1, not over it.
+Finally, the results will be added alongside Version 1 results instead of replacing them.
 
 ## Versioning
 
